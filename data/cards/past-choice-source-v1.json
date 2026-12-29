@@ -1,0 +1,7084 @@
+{
+  "source_file": "cards-37.0.0.255026.json",
+  "sha256": "3c7991d63b9905226320861844c2def8b839321294bd8b301a1c1632150083c2",
+  "past_set_ids": [
+    3,
+    4,
+    12,
+    13,
+    14,
+    15,
+    20,
+    21,
+    23,
+    25,
+    27,
+    1001,
+    1004,
+    1125,
+    1127,
+    1129,
+    1130,
+    1158,
+    1347,
+    1403,
+    1414,
+    1443,
+    1463,
+    1466,
+    1525,
+    1578,
+    1626,
+    1635,
+    1658,
+    1691,
+    1776,
+    1809,
+    1858,
+    1869,
+    1892,
+    1897,
+    1898,
+    1905,
+    1935
+  ],
+  "source": {
+    "id": "TIME_707",
+    "dbf_id": 122833,
+    "name": "平行现实",
+    "name_en": "Alternate Reality",
+    "text": "将你的手牌和牌库里的牌替换为来自过去的随机<b>抉择</b>牌，其法力值消耗减少（1）点。",
+    "text_en": "[x]Replace your hand and\ndeck with random <b>Choose\nOne</b> cards from the past.\nThey cost (1) less.",
+    "cost": 2,
+    "attack": null,
+    "health": null,
+    "type": "SPELL",
+    "collectible": true,
+    "tags": {
+      "COST": 2,
+      "CARD_SET": 1957,
+      "CLASS": 2,
+      "CARDTYPE": 5,
+      "RARITY": 4,
+      "COLLECTIBLE": 1
+    },
+    "card_set_id": 1957,
+    "source_entity_version": "2",
+    "reference_tags": [],
+    "power_keyword_tags": [],
+    "related_dbf_ids": [],
+    "xml_card_references": [],
+    "unmapped_xml_nodes": [
+      {
+        "tag": "Tag",
+        "attributes": {
+          "enumID": "342",
+          "name": "ARTISTNAME",
+          "type": "String"
+        },
+        "text": "Jakub Kasper"
+      },
+      {
+        "tag": "ReferencedTag",
+        "attributes": {
+          "enumID": "443",
+          "name": "CHOOSE_ONE",
+          "type": "Int",
+          "value": "1"
+        }
+      }
+    ]
+  },
+  "roots": [
+    {
+      "id": "AT_037",
+      "dbf_id": 2792,
+      "name": "活体根须",
+      "name_en": "Living Roots",
+      "text": "<b>抉择：</b>造成$2点伤害；或者召唤两个1/1的树苗。",
+      "text_en": "<b>Choose One -</b> Deal $2 damage; or Summon two 1/1 Saplings.",
+      "cost": 1,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": true,
+      "tags": {
+        "COST": 1,
+        "CARD_SET": 15,
+        "CLASS": 2,
+        "CARDTYPE": 5,
+        "RARITY": 1,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "SPELL_SCHOOL": 4
+      },
+      "card_set_id": 15,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Dan Brereton"
+        }
+      ]
+    },
+    {
+      "id": "AT_042",
+      "dbf_id": 2783,
+      "name": "刃牙德鲁伊",
+      "name_en": "Druid of the Saber",
+      "text": "<b>抉择：</b>变形成为2/1并具有<b>冲锋</b>；或者变形成为3/2并具有<b>潜行</b>。",
+      "text_en": "[x]<b>Choose One -</b> Transform\ninto a 2/1 with <b>Charge</b>;\nor a 3/2 with <b>Stealth</b>.",
+      "cost": 2,
+      "attack": 2,
+      "health": 1,
+      "type": "MINION",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 1,
+        "ATK": 2,
+        "COST": 2,
+        "CARD_SET": 15,
+        "CLASS": 2,
+        "CARDTYPE": 4,
+        "RARITY": 1,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1
+      },
+      "card_set_id": 15,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Arthur Gimaldinov"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "191",
+            "name": "STEALTH",
+            "type": "Int",
+            "value": "1"
+          }
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "197",
+            "name": "CHARGE",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "AV_295",
+      "dbf_id": 70320,
+      "name": "占领冷齿矿洞",
+      "name_en": "Capture Coldtooth Mine",
+      "text": "<b>抉择：</b>抽取你法力值消耗最低的牌；或者抽取你法力值消耗最高的牌。",
+      "text_en": "<b>Choose One -</b> Draw your lowest Cost card;\nor Draw your highest\nCost card.",
+      "cost": 2,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": true,
+      "tags": {
+        "COST": 2,
+        "CARD_SET": 1626,
+        "CLASS": 2,
+        "CARDTYPE": 5,
+        "RARITY": 4,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1
+      },
+      "card_set_id": 1626,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Zoltan Boros"
+        }
+      ]
+    },
+    {
+      "id": "BOT_422",
+      "dbf_id": 48609,
+      "name": "牛头人园丁",
+      "name_en": "Tending Tauren",
+      "text": "<b>抉择：</b>\n使你的所有其他随从获得+1/+1；或者召唤两个2/2的树人。",
+      "text_en": "[x]<b>Choose One -</b> Give your\nother minions +1/+1;\nor Summon two\n2/2 Treants.",
+      "cost": 6,
+      "attack": 3,
+      "health": 4,
+      "type": "MINION",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 4,
+        "ATK": 3,
+        "COST": 6,
+        "CARD_SET": 1127,
+        "CLASS": 2,
+        "CARDTYPE": 4,
+        "RARITY": 3,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1
+      },
+      "card_set_id": 1127,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Zoltan Boros"
+        }
+      ]
+    },
+    {
+      "id": "BRM_010",
+      "dbf_id": 2292,
+      "name": "烈焰德鲁伊",
+      "name_en": "Druid of the Flame",
+      "text": "<b>抉择：</b>变形成为5/2的随从；或者变形成为2/5的随从。",
+      "text_en": "<b>Choose One -</b> Transform into a 5/2 minion; or a 2/5 minion.",
+      "cost": 3,
+      "attack": 2,
+      "health": 2,
+      "type": "MINION",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 2,
+        "ATK": 2,
+        "COST": 3,
+        "CARD_SET": 14,
+        "CLASS": 2,
+        "CARDTYPE": 4,
+        "RARITY": 1,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1
+      },
+      "card_set_id": 14,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Stanley Lau"
+        }
+      ]
+    },
+    {
+      "id": "CFM_308",
+      "dbf_id": 40416,
+      "name": "遗忘之王库恩",
+      "name_en": "Kun the Forgotten King",
+      "text": "<b>抉择：</b>获得10点护甲值；或者复原你的法力水晶。",
+      "text_en": "<b>Choose One -</b> Gain 10 Armor; or Refresh your Mana Crystals.",
+      "cost": 10,
+      "attack": 7,
+      "health": 7,
+      "type": "MINION",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 7,
+        "ATK": 7,
+        "COST": 10,
+        "ELITE": 1,
+        "CARD_SET": 25,
+        "CLASS": 2,
+        "CARDRACE": 11,
+        "CARDTYPE": 4,
+        "RARITY": 5,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1
+      },
+      "card_set_id": 25,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Jon Neimeister"
+        }
+      ]
+    },
+    {
+      "id": "CFM_602",
+      "dbf_id": 40372,
+      "name": "青玉护符",
+      "name_en": "Jade Idol",
+      "text": "<b>抉择：</b>召唤一个{0}的<b>青玉魔像</b>；或者将该牌的三张复制洗入你的牌库。@<b>抉择：</b>召唤一个<b>青玉魔像</b>；或者将该牌的三张复制洗入你的\n牌库。",
+      "text_en": "<b>Choose One -</b> Summon a{1} {0} <b>Jade Golem</b>; or Shuffle 3 copies of this card into your deck.@<b>Choose One -</b> Summon a <b>Jade Golem</b>; or Shuffle 3 copies of this card into your deck.",
+      "cost": 1,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": true,
+      "tags": {
+        "COST": 1,
+        "CARD_SET": 25,
+        "CLASS": 2,
+        "CARDTYPE": 5,
+        "RARITY": 3,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1
+      },
+      "card_set_id": 25,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Matthew O'Connor"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "441",
+            "name": "JADE_GOLEM",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "DAL_350",
+      "dbf_id": 51769,
+      "name": "水晶之力",
+      "name_en": "Crystal Power",
+      "text": "<b>抉择：</b>对一个随从造成$2点伤害；或者恢复#5点生命值。",
+      "text_en": "<b>Choose One -</b> Deal $2 damage to a minion; or_Restore #5 Health.",
+      "cost": 1,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": true,
+      "tags": {
+        "COST": 1,
+        "CARD_SET": 1130,
+        "CLASS": 2,
+        "FACTION": 3,
+        "CARDTYPE": 5,
+        "RARITY": 1,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "SPELL_SCHOOL": 4
+      },
+      "card_set_id": 1130,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Arthur Bozonnet"
+        }
+      ]
+    },
+    {
+      "id": "DED_001",
+      "dbf_id": 65580,
+      "name": "暗礁德鲁伊",
+      "name_en": "Druid of the Reef",
+      "text": "<b>抉择：</b>变形成为3/1并具有<b>突袭</b>的鲨鱼；或者变形成为1/3并具有<b>嘲讽</b>的海龟。",
+      "text_en": "[x]<b>Choose One - </b>Transform into\na 3/1 Shark with <b>Rush</b>; or\na 1/3 Turtle with <b>Taunt</b>.",
+      "cost": 1,
+      "attack": 1,
+      "health": 1,
+      "type": "MINION",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 1,
+        "ATK": 1,
+        "COST": 1,
+        "CARD_SET": 1578,
+        "CLASS": 2,
+        "CARDTYPE": 4,
+        "RARITY": 1,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "MINI_SET": 1
+      },
+      "card_set_id": 1578,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Zoltan Boros"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "190",
+            "name": "TAUNT",
+            "type": "Int",
+            "value": "1"
+          }
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "791",
+            "name": "RUSH",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "DEEP_027",
+      "dbf_id": 102427,
+      "name": "暗石守卫",
+      "name_en": "Gloomstone Guardian",
+      "text": "<b>嘲讽</b>。<b>抉择：</b>弃两张牌；或者摧毁你的一个法力水晶。<b>锻造：</b>无需弃牌或摧毁。",
+      "text_en": "[x]<b>Taunt</b>. <b>Choose One -</b>\nDiscard 2 cards; or Destroy\none of your Mana Crystals.\n<b>Forge:</b> Do NEITHER.",
+      "cost": 4,
+      "attack": 6,
+      "health": 8,
+      "type": "MINION",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 8,
+        "ATK": 6,
+        "COST": 4,
+        "CARD_SET": 1892,
+        "TAUNT": 1,
+        "CLASS": 2,
+        "CARDRACE": 18,
+        "CARDTYPE": 4,
+        "RARITY": 3,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "MULTIPLE_CLASSES": 258,
+        "COLLECTION_RELATED_CARD_DATABASE_ID": 102431,
+        "DECK_ACTION_COST": 2,
+        "MINI_SET": 1,
+        "FORGE": 1,
+        "FORGES_INTO": 102431
+      },
+      "card_set_id": 1892,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Sergey Tsvelykh"
+        }
+      ]
+    },
+    {
+      "id": "DMF_061",
+      "dbf_id": 61462,
+      "name": "马戏团树艺师",
+      "name_en": "Faire Arborist",
+      "text": "<b>抉择：</b>抽一张牌；或者召唤一个2/2的树人。<b>腐蚀：</b>同时拥有两种效果。",
+      "text_en": "[x]<b>Choose One - </b>Draw a card;\nor Summon a 2/2 Treant.\n<b>Corrupt:</b> Do both.",
+      "cost": 3,
+      "attack": 2,
+      "health": 2,
+      "type": "MINION",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 2,
+        "ATK": 2,
+        "COST": 3,
+        "CARD_SET": 1466,
+        "CLASS": 2,
+        "CARDTYPE": 4,
+        "RARITY": 1,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "CORRUPT": 1,
+        "TRANSFORMED_FROM_CARD_VISUAL_TYPE": 1
+      },
+      "card_set_id": 1466,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "MAR Studio"
+        }
+      ]
+    },
+    {
+      "id": "DRG_311",
+      "dbf_id": 55039,
+      "name": "树木援军",
+      "name_en": "Treenforcements",
+      "text": "<b>抉择：</b>使一个随从获得+2生命值和<b>嘲讽</b>；或者召唤一个2/2的树人。",
+      "text_en": "[x]<b>Choose One -</b> Give a\nminion +2 Health and\n<b>Taunt</b>; or Summon a\n2/2 Treant.",
+      "cost": 1,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": true,
+      "tags": {
+        "COST": 1,
+        "CARD_SET": 1347,
+        "CLASS": 2,
+        "CARDTYPE": 5,
+        "RARITY": 3,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "SPELL_SCHOOL": 4
+      },
+      "card_set_id": 1347,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Jim Nelson"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "190",
+            "name": "TAUNT",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ETC_373",
+      "dbf_id": 94201,
+      "name": "集会鼓圈",
+      "name_en": "Drum Circle",
+      "text": "<b>抉择：</b>召唤五个2/2的树人；或者使你的所有随从获得+2/+4和<b>嘲讽</b>。",
+      "text_en": "<b>Choose One -</b> Summon five 2/2 Treants;\nor Give your minions +2/+4 and <b>Taunt</b>.",
+      "cost": 7,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": true,
+      "tags": {
+        "COST": 7,
+        "CARD_SET": 1809,
+        "CLASS": 2,
+        "CARDTYPE": 5,
+        "RARITY": 3,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "SPELL_SCHOOL": 4
+      },
+      "card_set_id": 1809,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "BOSi Studio"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "190",
+            "name": "TAUNT",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ETC_375",
+      "dbf_id": 94204,
+      "name": "沉静的吹笛人",
+      "name_en": "Peaceful Piper",
+      "text": "<b>抉择：</b>抽一张野兽牌；或者<b>发现</b>一张野兽牌。",
+      "text_en": "<b>Choose One -</b> Draw a Beast; or <b>Discover</b> one.",
+      "cost": 1,
+      "attack": 1,
+      "health": 1,
+      "type": "MINION",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 1,
+        "ATK": 1,
+        "COST": 1,
+        "CARD_SET": 1809,
+        "CLASS": 2,
+        "CARDTYPE": 4,
+        "RARITY": 1,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "USE_DISCOVER_VISUALS": 1
+      },
+      "card_set_id": 1809,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Tanamaes Leejierasaes"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "415",
+            "name": "DISCOVER",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ETC_387",
+      "dbf_id": 94251,
+      "name": "根音古韵",
+      "name_en": "Rhythm and Roots",
+      "text": "<b>秘密抉择：</b>2回合后召唤三棵5/5的古树；或者4回合后召唤三个8/8的巨人。",
+      "text_en": "[x]<b>Choose One (Secretly) -</b>\nSummon three 5/5\nAncients in 2 turns; or\n8/8 Giants in 4 turns.",
+      "cost": 4,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": true,
+      "tags": {
+        "COST": 4,
+        "ELITE": 1,
+        "CARD_SET": 1809,
+        "CLASS": 2,
+        "CARDTYPE": 5,
+        "RARITY": 5,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "818": 1,
+        "SPELL_SCHOOL": 4
+      },
+      "card_set_id": 1809,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "L. Lullabi & K. Turovec"
+        },
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "818",
+            "name": "1",
+            "type": "Int",
+            "value": "1"
+          },
+          "normalized_key": "818"
+        }
+      ]
+    },
+    {
+      "id": "EX1_154",
+      "dbf_id": 836,
+      "name": "愤怒",
+      "name_en": "Wrath",
+      "text": "<b>抉择：</b>\n对一个随从造成$3点伤害；或者造成$1点伤害并抽一张牌。",
+      "text_en": "<b>Choose One -</b>\nDeal $3 damage to a minion; or $1 damage\nand draw a card.",
+      "cost": 2,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": true,
+      "tags": {
+        "COST": 2,
+        "CARD_SET": 3,
+        "CLASS": 2,
+        "FACTION": 3,
+        "CARDTYPE": 5,
+        "RARITY": 1,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "SPELL_SCHOOL": 4
+      },
+      "card_set_id": 3,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Raymond Swanland"
+        }
+      ]
+    },
+    {
+      "id": "EX1_155",
+      "dbf_id": 151,
+      "name": "自然印记",
+      "name_en": "Mark of Nature",
+      "text": "<b>抉择：</b>\n使一个随从获得+4攻击力；或者+4生命值和<b>嘲讽</b>。",
+      "text_en": "<b>Choose One -</b> Give a minion +4 Attack; or +4 Health and <b>Taunt</b>.",
+      "cost": 3,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": true,
+      "tags": {
+        "COST": 3,
+        "CARD_SET": 3,
+        "CLASS": 2,
+        "FACTION": 3,
+        "CARDTYPE": 5,
+        "RARITY": 1,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "SPELL_SCHOOL": 4
+      },
+      "card_set_id": 3,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Clint Langley"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "190",
+            "name": "TAUNT",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EX1_160",
+      "dbf_id": 503,
+      "name": "野性之力",
+      "name_en": "Power of the Wild",
+      "text": "<b>抉择：</b>使你的所有随从获得+1/+1；或者召唤一只3/2的\n猎豹。",
+      "text_en": "<b>Choose One -</b> Give your minions +1/+1; or Summon a 3/2 Panther.",
+      "cost": 2,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": true,
+      "tags": {
+        "COST": 2,
+        "CARD_SET": 3,
+        "CLASS": 2,
+        "FACTION": 3,
+        "CARDTYPE": 5,
+        "RARITY": 1,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1
+      },
+      "card_set_id": 3,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Steve Tappin"
+        }
+      ]
+    },
+    {
+      "id": "EX1_164",
+      "dbf_id": 95,
+      "name": "滋养",
+      "name_en": "Nourish",
+      "text": "<b>抉择：</b>获得两个法力水晶；或者抽三张牌。",
+      "text_en": "<b>Choose One -</b> Gain 2_Mana Crystals; or Draw 3 cards.",
+      "cost": 5,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": true,
+      "tags": {
+        "COST": 5,
+        "CARD_SET": 3,
+        "CLASS": 2,
+        "FACTION": 3,
+        "CARDTYPE": 5,
+        "RARITY": 3,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "SPELL_SCHOOL": 4
+      },
+      "card_set_id": 3,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Terese Nielsen"
+        }
+      ]
+    },
+    {
+      "id": "EX1_165",
+      "dbf_id": 692,
+      "name": "利爪德鲁伊",
+      "name_en": "Druid of the Claw",
+      "text": "<b>抉择：</b>变形成为7/6并具有<b>突袭</b>；或者变形成为4/9并具有<b>嘲讽</b>。",
+      "text_en": "[x]<b>Choose One -</b> Transform\ninto a 7/6 with <b>Rush</b>;\nor a 4/9 with <b>Taunt</b>.",
+      "cost": 6,
+      "attack": 4,
+      "health": 6,
+      "type": "MINION",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 6,
+        "ATK": 4,
+        "COST": 6,
+        "CARD_SET": 3,
+        "CLASS": 2,
+        "FACTION": 3,
+        "CARDTYPE": 4,
+        "RARITY": 1,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1
+      },
+      "card_set_id": 3,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Luca Zontini"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "190",
+            "name": "TAUNT",
+            "type": "Int",
+            "value": "1"
+          }
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "791",
+            "name": "RUSH",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EX1_166",
+      "dbf_id": 601,
+      "name": "丛林守护者",
+      "name_en": "Keeper of the Grove",
+      "text": "<b>抉择：</b>造成2点伤害；或者<b>沉默</b>一个随从。",
+      "text_en": "<b>Choose One -</b> Deal_2_damage; or <b>Silence</b> a minion.",
+      "cost": 4,
+      "attack": 2,
+      "health": 4,
+      "type": "MINION",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 4,
+        "ATK": 2,
+        "COST": 4,
+        "CARD_SET": 3,
+        "CLASS": 2,
+        "FACTION": 3,
+        "CARDTYPE": 4,
+        "RARITY": 3,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1
+      },
+      "card_set_id": 3,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Gabor Szikszai"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "339",
+            "name": "SILENCE",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EX1_178",
+      "dbf_id": 1035,
+      "name": "战争古树",
+      "name_en": "Ancient of War",
+      "text": "<b>抉择：</b>\n+5攻击力；或者+5生命值并具有<b>嘲讽</b>。",
+      "text_en": "<b>Choose One -</b>\n+5 Attack; or +5 Health and <b>Taunt</b>.",
+      "cost": 7,
+      "attack": 5,
+      "health": 5,
+      "type": "MINION",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 5,
+        "ATK": 5,
+        "COST": 7,
+        "CARD_SET": 3,
+        "CLASS": 2,
+        "FACTION": 3,
+        "CARDTYPE": 4,
+        "RARITY": 4,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1
+      },
+      "card_set_id": 3,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Sean O’Daniels"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "190",
+            "name": "TAUNT",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "EX1_573",
+      "dbf_id": 36,
+      "name": "塞纳留斯",
+      "name_en": "Cenarius",
+      "text": "<b>抉择：</b>使你的所有其他随从获得+2/+2；或者召唤两个2/2并具有<b>嘲讽</b>的树人。",
+      "text_en": "<b>Choose One -</b> Give your other minions +2/+2; or Summon two 2/2 Treants with <b>Taunt</b>.",
+      "cost": 8,
+      "attack": 5,
+      "health": 8,
+      "type": "MINION",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 8,
+        "ATK": 5,
+        "COST": 8,
+        "ELITE": 1,
+        "CARD_SET": 3,
+        "CLASS": 2,
+        "FACTION": 3,
+        "CARDTYPE": 4,
+        "RARITY": 5,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "HAS_SIGNATURE_QUALITY": 1
+      },
+      "card_set_id": 3,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Alex Horley Orlandelli"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "190",
+            "name": "TAUNT",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "GDB_851",
+      "dbf_id": 110891,
+      "name": "星域相变射线",
+      "name_en": "Astral Phaser",
+      "text": "<b>抉择：</b>随机对两个敌方随从造成$2点伤害；或者使一个敌方随从<b>休眠</b>2回合。",
+      "text_en": "<b>Choose One -</b> Deal $2 damage to two random enemy minions; or Make one <b>Dormant</b> for 2 turns.",
+      "cost": 2,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": true,
+      "tags": {
+        "COST": 2,
+        "CARD_SET": 1935,
+        "CLASS": 2,
+        "CARDTYPE": 5,
+        "RARITY": 3,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "SPELL_SCHOOL": 1
+      },
+      "card_set_id": 1935,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Patrik Bjorkstrom"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "1518",
+            "name": "DORMANT",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "GIL_188",
+      "dbf_id": 46859,
+      "name": "镰刀德鲁伊",
+      "name_en": "Druid of the Scythe",
+      "text": "<b>抉择：</b>变形成为4/2并具有<b>突袭</b>；或者变形成为2/4并具有<b>嘲讽</b>。",
+      "text_en": "[x]<b>Choose One -</b> Transform\ninto a 4/2 with <b>Rush</b>;\nor a 2/4 with <b>Taunt</b>.",
+      "cost": 3,
+      "attack": 2,
+      "health": 2,
+      "type": "MINION",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 2,
+        "ATK": 2,
+        "COST": 3,
+        "CARD_SET": 1125,
+        "CLASS": 2,
+        "CARDTYPE": 4,
+        "RARITY": 1,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1
+      },
+      "card_set_id": 1125,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Luke Mancini"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "190",
+            "name": "TAUNT",
+            "type": "Int",
+            "value": "1"
+          }
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "791",
+            "name": "RUSH",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "GVG_030",
+      "dbf_id": 2096,
+      "name": "电镀机械熊仔",
+      "name_en": "Anodized Robo Cub",
+      "text": "<b>嘲讽，抉择：</b>\n+1攻击力；或者+1生命值。",
+      "text_en": "<b>Taunt</b>. <b>Choose One -</b>\n+1 Attack; or +1 Health.",
+      "cost": 2,
+      "attack": 2,
+      "health": 2,
+      "type": "MINION",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 2,
+        "ATK": 2,
+        "COST": 2,
+        "CARD_SET": 13,
+        "TAUNT": 1,
+        "CLASS": 2,
+        "CARDRACE": 17,
+        "CARDTYPE": 4,
+        "RARITY": 1,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "2542": 1
+      },
+      "card_set_id": 13,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Eva Widermann"
+        },
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "2542",
+            "name": "1",
+            "type": "Int",
+            "value": "1"
+          },
+          "normalized_key": "2542"
+        }
+      ]
+    },
+    {
+      "id": "GVG_032",
+      "dbf_id": 2225,
+      "name": "林地树妖",
+      "name_en": "Grove Tender",
+      "text": "<b>抉择：</b>使每个玩家获得一个法力水晶；或每个玩家抽一张牌。",
+      "text_en": "<b>Choose One -</b> Give each player a Mana Crystal; or Each player draws a card.",
+      "cost": 3,
+      "attack": 2,
+      "health": 4,
+      "type": "MINION",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 4,
+        "ATK": 2,
+        "COST": 3,
+        "CARD_SET": 13,
+        "CLASS": 2,
+        "CARDTYPE": 4,
+        "RARITY": 3,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1
+      },
+      "card_set_id": 13,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Chris Rahn"
+        }
+      ]
+    },
+    {
+      "id": "GVG_041",
+      "dbf_id": 2009,
+      "name": "黑暗私语",
+      "name_en": "Dark Wispers",
+      "text": "<b>抉择：</b>\n召唤5个小精灵；或者使一个随从获得+5/+5和<b>嘲讽</b>。",
+      "text_en": "<b>Choose One -</b> Summon 5 Wisps; or Give_a minion +5/+5 and <b>Taunt</b>.",
+      "cost": 6,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": true,
+      "tags": {
+        "COST": 6,
+        "CARD_SET": 13,
+        "CLASS": 2,
+        "CARDTYPE": 5,
+        "RARITY": 4,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "SPELL_SCHOOL": 4
+      },
+      "card_set_id": 13,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Trent Kaniuga"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "190",
+            "name": "TAUNT",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ICC_047",
+      "dbf_id": 42615,
+      "name": "命运织网蛛",
+      "name_en": "Fatespinner",
+      "text": "<b>秘密亡语：</b>\n<b>抉择：</b>对所有随从造成3点伤害；或者使所有随从获得+2/+2。",
+      "text_en": "<b>Choose a Deathrattle (Secretly) -</b> Deal 3 damage to all minions; or Give them +2/+2.",
+      "cost": 5,
+      "attack": 5,
+      "health": 3,
+      "type": "MINION",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 3,
+        "ATK": 5,
+        "COST": 5,
+        "CARD_SET": 1001,
+        "CLASS": 2,
+        "CARDRACE": 11,
+        "CARDTYPE": 4,
+        "RARITY": 4,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "818": 1
+      },
+      "card_set_id": 1001,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Dan Scott"
+        },
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "818",
+            "name": "1",
+            "type": "Int",
+            "value": "1"
+          },
+          "normalized_key": "818"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "217",
+            "name": "DEATHRATTLE",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ICC_051",
+      "dbf_id": 42651,
+      "name": "虫群德鲁伊",
+      "name_en": "Druid of the Swarm",
+      "text": "<b>抉择：</b>变形成为1/2并具有<b>剧毒</b>；或者变形成为1/5并具有<b>嘲讽</b>。",
+      "text_en": "<b>Choose One -</b> Transform into a 1/2 with <b>Poisonous</b>; or a 1/5 with <b>Taunt</b>.",
+      "cost": 2,
+      "attack": 1,
+      "health": 2,
+      "type": "MINION",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 2,
+        "ATK": 1,
+        "COST": 2,
+        "CARD_SET": 1001,
+        "CLASS": 2,
+        "CARDTYPE": 4,
+        "RARITY": 3,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1
+      },
+      "card_set_id": 1001,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Zoltan Boros"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "190",
+            "name": "TAUNT",
+            "type": "Int",
+            "value": "1"
+          }
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "363",
+            "name": "POISONOUS",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ICC_832",
+      "dbf_id": 43417,
+      "name": "污染者玛法里奥",
+      "name_en": "Malfurion the Pestilent",
+      "text": "<b>抉择：</b>召唤两只具有<b>剧毒</b>的蜘蛛；或者召唤两只具有<b>嘲讽</b>的甲虫。",
+      "text_en": "[x]<b>Choose One -</b>\nSummon 2 <b>Poisonous</b>\nSpiders; or 2 Scarabs\nwith <b>Taunt</b>.",
+      "cost": 7,
+      "attack": null,
+      "health": 30,
+      "type": "HERO",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 30,
+        "COST": 7,
+        "ELITE": 1,
+        "CARD_SET": 1001,
+        "CLASS": 2,
+        "CARDTYPE": 3,
+        "RARITY": 5,
+        "ARMOR": 5,
+        "COLLECTIBLE": 1,
+        "HERO_POWER": 43182,
+        "CHOOSE_ONE": 1
+      },
+      "card_set_id": 1001,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [
+        {
+          "tag": "HERO_POWER",
+          "dbf_id": 43182,
+          "card_id": "ICC_832p"
+        }
+      ],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Alex Horley Orlandelli"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "190",
+            "name": "TAUNT",
+            "type": "Int",
+            "value": "1"
+          }
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "363",
+            "name": "POISONOUS",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "JAM_026",
+      "dbf_id": 95395,
+      "name": "人气树精",
+      "name_en": "Popular Pixie",
+      "text": "<b>抉择：</b>复原你的英雄技能；或者使你的下一个英雄技能的法力值消耗为（0）点。",
+      "text_en": "[x]<b>Choose One -</b> Refresh\nyour Hero Power; or\nYour next one costs (0).",
+      "cost": 2,
+      "attack": 2,
+      "health": 3,
+      "type": "MINION",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 3,
+        "ATK": 2,
+        "COST": 2,
+        "CARD_SET": 1809,
+        "CLASS": 2,
+        "CARDTYPE": 4,
+        "RARITY": 1,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "MINI_SET": 1
+      },
+      "card_set_id": 1809,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Melvin Chan"
+        }
+      ]
+    },
+    {
+      "id": "JAM_027",
+      "dbf_id": 98413,
+      "name": "饭圈迷弟",
+      "name_en": "Fanboy",
+      "text": "<b>抉择：</b>使一个友方随从获得+2攻击力和<b>突袭</b>；或者+2生命值和<b>吸血</b>。",
+      "text_en": "[x]<b>Choose One -</b> Give a friendly\nminion +2 Attack and <b>Rush</b>;\nor +2 Health and <b>Lifesteal</b>.",
+      "cost": 2,
+      "attack": 2,
+      "health": 2,
+      "type": "MINION",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 2,
+        "ATK": 2,
+        "COST": 2,
+        "CARD_SET": 1809,
+        "CLASS": 6,
+        "CARDTYPE": 4,
+        "RARITY": 1,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "MULTIPLE_CLASSES": 34,
+        "MINI_SET": 1
+      },
+      "card_set_id": 1809,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Mauricio Herrera"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "685",
+            "name": "LIFESTEAL",
+            "type": "Int",
+            "value": "1"
+          }
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "791",
+            "name": "RUSH",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "LOE_115",
+      "dbf_id": 13335,
+      "name": "乌鸦神像",
+      "name_en": "Raven Idol",
+      "text": "<b>抉择：</b>\n<b>发现</b>一张随从牌；或者<b>发现</b>一张法术牌。",
+      "text_en": "<b>Choose One -</b>\n<b>Discover</b> a minion; or <b>Discover</b> a spell.",
+      "cost": 1,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": true,
+      "tags": {
+        "COST": 1,
+        "CARD_SET": 20,
+        "CLASS": 2,
+        "CARDTYPE": 5,
+        "RARITY": 1,
+        "COLLECTIBLE": 1,
+        "DISCOVER": 1,
+        "CHOOSE_ONE": 1,
+        "USE_DISCOVER_VISUALS": 1
+      },
+      "card_set_id": 20,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "A. J. Nazzaro"
+        }
+      ]
+    },
+    {
+      "id": "MAW_025",
+      "dbf_id": 79757,
+      "name": "噬渊律师",
+      "name_en": "Attorney-at-Maw",
+      "text": "<b>抉择：</b><b>沉默</b>一个随从；或者使一个随从在本回合中获得<b>免疫</b>。",
+      "text_en": "<b>Choose One -</b> <b>Silence</b>\na minion; or Give a minion <b>Immune</b> this turn.",
+      "cost": 2,
+      "attack": 1,
+      "health": 3,
+      "type": "MINION",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 3,
+        "ATK": 1,
+        "COST": 2,
+        "CARD_SET": 1691,
+        "CLASS": 2,
+        "CARDTYPE": 4,
+        "RARITY": 1,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "MINI_SET": 1
+      },
+      "card_set_id": 1691,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Alex Stone"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "240",
+            "name": "IMMUNE",
+            "type": "Int",
+            "value": "1"
+          }
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "339",
+            "name": "SILENCE",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "NEW1_007",
+      "dbf_id": 86,
+      "name": "星辰坠落",
+      "name_en": "Starfall",
+      "text": "<b>抉择：</b>对一个随从造成$5点伤害；或者对所有敌方随从造成$2点伤害。",
+      "text_en": "<b>Choose One -</b>\nDeal $5 damage to a minion; or $2 damage to all enemy minions.",
+      "cost": 5,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": true,
+      "tags": {
+        "COST": 5,
+        "CARD_SET": 3,
+        "CLASS": 2,
+        "CARDTYPE": 5,
+        "RARITY": 3,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "SPELL_SCHOOL": 1
+      },
+      "card_set_id": 3,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Richard Wright"
+        }
+      ]
+    },
+    {
+      "id": "NEW1_008",
+      "dbf_id": 920,
+      "name": "知识古树",
+      "name_en": "Ancient of Lore",
+      "text": "<b>抉择：</b>抽两张牌；或者恢复#7点生命值。",
+      "text_en": "<b>Choose One -</b> Draw 2 cards; or Restore #7 Health.",
+      "cost": 7,
+      "attack": 7,
+      "health": 7,
+      "type": "MINION",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 7,
+        "ATK": 7,
+        "COST": 7,
+        "CARD_SET": 3,
+        "CLASS": 2,
+        "CARDTYPE": 4,
+        "RARITY": 4,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1
+      },
+      "card_set_id": 3,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Patrik Hjelm"
+        }
+      ]
+    },
+    {
+      "id": "OG_047",
+      "dbf_id": 38334,
+      "name": "野性之怒",
+      "name_en": "Feral Rage",
+      "text": "<b>抉择：</b>使你的英雄在本回合中获得+4攻击力；或者获得8点护甲值。",
+      "text_en": "<b>Choose One -</b> Give your hero +4 Attack this turn; or Gain 8 Armor.",
+      "cost": 3,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": true,
+      "tags": {
+        "COST": 3,
+        "CARD_SET": 21,
+        "CLASS": 2,
+        "CARDTYPE": 5,
+        "RARITY": 1,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1
+      },
+      "card_set_id": 21,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Alex Alexandrov"
+        }
+      ]
+    },
+    {
+      "id": "OG_195",
+      "dbf_id": 38655,
+      "name": "上古之神的小精灵",
+      "name_en": "Wisps of the Old Gods",
+      "text": "<b>抉择：</b>召唤七个1/1的小精灵；或者使你的所有随从获得+2/+2。",
+      "text_en": "<b>Choose One -</b> Summon seven 1/1 Wisps; or Give your minions +2/+2.",
+      "cost": 7,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": true,
+      "tags": {
+        "COST": 7,
+        "CARD_SET": 21,
+        "CLASS": 2,
+        "CARDTYPE": 5,
+        "RARITY": 4,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "SPELL_SCHOOL": 4
+      },
+      "card_set_id": 21,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Skan Srisuwan"
+        }
+      ]
+    },
+    {
+      "id": "OG_202",
+      "dbf_id": 38718,
+      "name": "泥潭守护者",
+      "name_en": "Mire Keeper",
+      "text": "<b>抉择：</b>召唤一个2/2的泥浆怪；或者获得一个空的法力水晶。",
+      "text_en": "[x]<b>Choose One -</b> Summon a\n2/2 Slime; or Gain an\nempty Mana Crystal.",
+      "cost": 4,
+      "attack": 3,
+      "health": 4,
+      "type": "MINION",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 4,
+        "ATK": 3,
+        "COST": 4,
+        "CARD_SET": 21,
+        "CLASS": 2,
+        "CARDTYPE": 4,
+        "RARITY": 3,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1
+      },
+      "card_set_id": 21,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Zoltan Boros"
+        }
+      ]
+    },
+    {
+      "id": "ONY_018",
+      "dbf_id": 71241,
+      "name": "暴烈枭兽",
+      "name_en": "Boomkin",
+      "text": "<b>抉择：</b>为你的英雄恢复#8点生命值；或者造成4点伤害。",
+      "text_en": "<b>Choose One - </b>Restore\n#8 Health to your hero; or Deal 4 damage.",
+      "cost": 5,
+      "attack": 4,
+      "health": 5,
+      "type": "MINION",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 5,
+        "ATK": 4,
+        "COST": 5,
+        "CARD_SET": 1626,
+        "CLASS": 2,
+        "CARDTYPE": 4,
+        "RARITY": 3,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "MINI_SET": 1
+      },
+      "card_set_id": 1626,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "BOSi Studio"
+        }
+      ]
+    },
+    {
+      "id": "REV_311",
+      "dbf_id": 77562,
+      "name": "夜影花蕾",
+      "name_en": "Nightshade Bud",
+      "text": "<b>抉择：</b>从你的牌库中<b>发现</b>一张随从牌并召唤；或者一张法术牌并施放。",
+      "text_en": "<b>Choose One - </b><b>Discover</b> a minion from your deck to summon;\nor a spell to cast.",
+      "cost": 8,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": true,
+      "tags": {
+        "COST": 8,
+        "CARD_SET": 1691,
+        "CLASS": 2,
+        "CARDTYPE": 5,
+        "RARITY": 3,
+        "COLLECTIBLE": 1,
+        "DISCOVER": 1,
+        "CHOOSE_ONE": 1,
+        "USE_DISCOVER_VISUALS": 1,
+        "SPELL_SCHOOL": 4
+      },
+      "card_set_id": 1691,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Michaela Nienaber"
+        }
+      ]
+    },
+    {
+      "id": "RLK_654",
+      "dbf_id": 85049,
+      "name": "甲虫通灵术",
+      "name_en": "Beetlemancy",
+      "text": "<b>抉择：</b>获得12点护甲值；或者召唤两只3/3并具有<b>嘲讽</b>的甲虫。",
+      "text_en": "[x]<b>Choose One</b> - Gain 12\nArmor; or Summon two\n3/3 Beetles with <b>Taunt</b>.",
+      "cost": 5,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": true,
+      "tags": {
+        "COST": 5,
+        "CARD_SET": 1776,
+        "CLASS": 2,
+        "CARDTYPE": 5,
+        "RARITY": 3,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1
+      },
+      "card_set_id": 1776,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Mooncolony"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "190",
+            "name": "TAUNT",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SCH_607",
+      "dbf_id": 59457,
+      "name": "大导师野爪",
+      "name_en": "Shan'do Wildclaw",
+      "text": "<b>抉择：</b>使你牌库中的所有野兽牌获得+1/+1；或者变形成为一只友方野兽的复制。",
+      "text_en": "[x]<b>Choose One -</b> Give Beasts\nin your deck +1/+1; or\nTransform into a copy\nof a friendly Beast.",
+      "cost": 3,
+      "attack": 3,
+      "health": 3,
+      "type": "MINION",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 3,
+        "ATK": 3,
+        "COST": 3,
+        "ELITE": 1,
+        "CARD_SET": 1443,
+        "CLASS": 3,
+        "CARDTYPE": 4,
+        "RARITY": 5,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "MULTIPLE_CLASSES": 6
+      },
+      "card_set_id": 1443,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Zoltan Boros"
+        }
+      ]
+    },
+    {
+      "id": "SCH_612",
+      "dbf_id": 59542,
+      "name": "雕琢符文",
+      "name_en": "Runic Carvings",
+      "text": "<b>抉择：</b>召唤四个2/2的树人图腾；或者<b>过载：</b>（2）召唤四个2/2并具有<b>突袭</b>的树人图腾。",
+      "text_en": "<b>Choose One -</b> Summon four 2/2 Treant Totems; or <b>Overload:</b> (2) to summon them with <b>Rush</b>.",
+      "cost": 6,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": true,
+      "tags": {
+        "COST": 6,
+        "CARD_SET": 1443,
+        "CLASS": 2,
+        "FACTION": 3,
+        "CARDTYPE": 5,
+        "RARITY": 4,
+        "OVERLOAD": 2,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "MULTIPLE_CLASSES": 130,
+        "SPELL_SCHOOL": 4
+      },
+      "card_set_id": 1443,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Konstantin Turovec"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "791",
+            "name": "RUSH",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SW_422",
+      "dbf_id": 64236,
+      "name": "播种施肥",
+      "name_en": "Sow the Soil",
+      "text": "<b>抉择：</b>使你的所有随从获得+1攻击力；或者召唤一个2/2的树人。",
+      "text_en": "<b>Choose One</b> - Give your minions +1 Attack; or_ Summon a 2/2 Treant.",
+      "cost": 1,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": true,
+      "tags": {
+        "COST": 1,
+        "CARD_SET": 1578,
+        "CLASS": 2,
+        "CARDTYPE": 5,
+        "RARITY": 1,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "SPELL_SCHOOL": 4
+      },
+      "card_set_id": 1578,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Jun Yan"
+        }
+      ]
+    },
+    {
+      "id": "TOY_801",
+      "dbf_id": 104583,
+      "name": "绿植幼龙",
+      "name_en": "Chia Drake",
+      "text": "<b>微缩</b>\n<b>抉择：</b>获得<b>法术伤害+1</b>；或者抽一张法术牌。",
+      "text_en": "<b>Miniaturize</b>\n<b>Choose One -</b> Gain\n<b>Spell Damage +1</b>; or\nDraw a spell.",
+      "cost": 4,
+      "attack": 3,
+      "health": 5,
+      "type": "MINION",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 5,
+        "ATK": 3,
+        "COST": 4,
+        "CARD_SET": 1897,
+        "CLASS": 2,
+        "CARDRACE": 24,
+        "CARDTYPE": 4,
+        "RARITY": 3,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "MINIATURIZE": 1
+      },
+      "card_set_id": 1897,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Mooncolony"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "192",
+            "name": "SPELLPOWER",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TRL_254",
+      "dbf_id": 50042,
+      "name": "神灵印记",
+      "name_en": "Mark of the Loa",
+      "text": "<b>抉择：</b>\n使一个随从获得+2/+4和<b>嘲讽</b>；或者召唤两个3/2的迅猛龙。",
+      "text_en": "<b>Choose One</b> -\nGive a minion +2/+4\nand <b>Taunt</b>; or Summon\ntwo 3/2 Raptors.",
+      "cost": 4,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": true,
+      "tags": {
+        "COST": 4,
+        "CARD_SET": 1129,
+        "CLASS": 2,
+        "CARDTYPE": 5,
+        "RARITY": 3,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "SPELL_SCHOOL": 4
+      },
+      "card_set_id": 1129,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Mauricio Herrera"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "190",
+            "name": "TAUNT",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TRL_343",
+      "dbf_id": 43310,
+      "name": "战争德鲁伊罗缇",
+      "name_en": "Wardruid Loti",
+      "text": "<b>抉择：</b>变形成为罗缇的四种恐龙形态之一。",
+      "text_en": "<b>Choose One - </b>Transform into one of Loti's four dinosaur forms.",
+      "cost": 3,
+      "attack": 1,
+      "health": 2,
+      "type": "MINION",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 2,
+        "ATK": 1,
+        "COST": 3,
+        "ELITE": 1,
+        "CARD_SET": 1129,
+        "CLASS": 2,
+        "CARDTYPE": 4,
+        "RARITY": 5,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1
+      },
+      "card_set_id": 1129,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Zoltan Boros"
+        }
+      ]
+    },
+    {
+      "id": "TSC_650",
+      "dbf_id": 73462,
+      "name": "划水好友",
+      "name_en": "Flipper Friends",
+      "text": "<b>抉择：</b>召唤一只6/6并具有<b>嘲讽</b>的虎鲸；或者六只1/1并具有<b>突袭</b>的海獭。",
+      "text_en": "[x]<b>Choose One</b> - Summon a\n6/6 Orca with <b>Taunt</b>; or\nsix 1/1 Otters with <b>Rush</b>.",
+      "cost": 5,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": true,
+      "tags": {
+        "COST": 5,
+        "CARD_SET": 1658,
+        "CLASS": 2,
+        "CARDTYPE": 5,
+        "RARITY": 1,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "SPELL_SCHOOL": 4
+      },
+      "card_set_id": 1658,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Matt Dixon"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "190",
+            "name": "TAUNT",
+            "type": "Int",
+            "value": "1"
+          }
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "791",
+            "name": "RUSH",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TTN_926",
+      "dbf_id": 98017,
+      "name": "生长古树",
+      "name_en": "Ancient of Growth",
+      "text": "<b>抉择：</b>召唤三个2/2的树人；或者将你的树人变形成为5/5并具有<b>嘲讽</b>的古树。",
+      "text_en": "[x]<b>Choose One -</b> Summon\nthree 2/2 Treants; or\n__Transform your Treants into__\n_5/5 Ancients with <b>Taunt</b>.",
+      "cost": 7,
+      "attack": 5,
+      "health": 5,
+      "type": "MINION",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 5,
+        "ATK": 5,
+        "COST": 7,
+        "CARD_SET": 1858,
+        "CLASS": 2,
+        "CARDTYPE": 4,
+        "RARITY": 4,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1
+      },
+      "card_set_id": 1858,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Edgar Hidalgo"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "190",
+            "name": "TAUNT",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TTN_940",
+      "dbf_id": 97629,
+      "name": "自然守护者弗蕾亚",
+      "name_en": "Freya, Keeper of Nature",
+      "text": "<b>抉择：</b>复制你的手牌；或者召唤所有其他友方随从的复制。",
+      "text_en": "[x]<b>Choose One -</b> Duplicate your\nhand; or Summon copies of\nall other friendly minions.",
+      "cost": 8,
+      "attack": 4,
+      "health": 6,
+      "type": "MINION",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 6,
+        "ATK": 4,
+        "COST": 8,
+        "ELITE": 1,
+        "CARD_SET": 1858,
+        "CLASS": 2,
+        "CARDTYPE": 4,
+        "RARITY": 5,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "HAS_SIGNATURE_QUALITY": 1
+      },
+      "card_set_id": 1858,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Tanamaes Leejierasaes"
+        }
+      ]
+    },
+    {
+      "id": "TTN_955",
+      "dbf_id": 100093,
+      "name": "生命缚誓者的礼物",
+      "name_en": "Lifebinder's Gift",
+      "text": "<b>抉择：</b>随机获取2张自然法术牌；或者使你手牌中法术牌的法力值消耗减少（1）点。",
+      "text_en": "<b>Choose One -</b> Get 2 random Nature spells; or Reduce the Cost of spells in your hand by (1).",
+      "cost": 2,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": true,
+      "tags": {
+        "COST": 2,
+        "CARD_SET": 1858,
+        "CLASS": 2,
+        "CARDTYPE": 5,
+        "RARITY": 1,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "SPELL_SCHOOL": 4
+      },
+      "card_set_id": 1858,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "BOSi Studio"
+        }
+      ]
+    },
+    {
+      "id": "ULD_135",
+      "dbf_id": 53576,
+      "name": "隐秘绿洲",
+      "name_en": "Hidden Oasis",
+      "text": "<b>抉择：</b>召唤一棵6/6并具有<b>嘲讽</b>的古树；或者恢复#12点生命值。",
+      "text_en": "<b>Choose One</b> - Summon a 6/6 Ancient with <b>Taunt</b>; or Restore #12 Health.",
+      "cost": 6,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": true,
+      "tags": {
+        "COST": 6,
+        "CARD_SET": 1158,
+        "CLASS": 2,
+        "CARDTYPE": 5,
+        "RARITY": 3,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "SPELL_SCHOOL": 4
+      },
+      "card_set_id": 1158,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Zoltan Boros"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "190",
+            "name": "TAUNT",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ULD_292",
+      "dbf_id": 54489,
+      "name": "绿洲涌动者",
+      "name_en": "Oasis Surger",
+      "text": "<b>突袭</b>\n<b>抉择：</b>获得+2/+2；或者召唤一个本随从的复制。",
+      "text_en": "<b>Rush</b>\n<b>Choose One -</b> Gain +2/+2; or Summon a copy of this minion.",
+      "cost": 5,
+      "attack": 3,
+      "health": 3,
+      "type": "MINION",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 3,
+        "ATK": 3,
+        "COST": 5,
+        "CARD_SET": 1158,
+        "CLASS": 2,
+        "CARDRACE": 18,
+        "CARDTYPE": 4,
+        "RARITY": 1,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "RUSH": 1
+      },
+      "card_set_id": 1158,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "MAR Studio"
+        }
+      ]
+    },
+    {
+      "id": "UNG_101",
+      "dbf_id": 40973,
+      "name": "变形神龟",
+      "name_en": "Shellshifter",
+      "text": "<b>抉择：</b>变形成为5/3并具有<b>潜行</b>；或者变形成为3/5并具有<b>嘲讽</b>。",
+      "text_en": "[x]<b>Choose One - </b>Transform\ninto a 5/3 with <b>Stealth</b>;\nor a 3/5 with <b>Taunt</b>.",
+      "cost": 4,
+      "attack": 3,
+      "health": 3,
+      "type": "MINION",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 3,
+        "ATK": 3,
+        "COST": 4,
+        "CARD_SET": 27,
+        "CLASS": 2,
+        "CARDTYPE": 4,
+        "RARITY": 3,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1
+      },
+      "card_set_id": 27,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Matt Dixon"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "190",
+            "name": "TAUNT",
+            "type": "Int",
+            "value": "1"
+          }
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "191",
+            "name": "STEALTH",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "WON_014",
+      "dbf_id": 102537,
+      "name": "鼓舞",
+      "name_en": "Invigorate",
+      "text": "<b>抉择：</b>获得一个空的法力水晶；或者抽一张牌。",
+      "text_en": "<b>Choose One -</b> Gain an empty Mana Crystal; or Draw a card.",
+      "cost": 2,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": true,
+      "tags": {
+        "COST": 2,
+        "CARD_SET": 1898,
+        "CLASS": 2,
+        "FACTION": 3,
+        "CARDTYPE": 5,
+        "RARITY": 3,
+        "251": 1,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "SPELL_SCHOOL": 4
+      },
+      "card_set_id": 1898,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "BOSi Studio"
+        },
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "251",
+            "name": "AttackVisualType",
+            "type": "Int",
+            "value": "1"
+          },
+          "normalized_key": "251"
+        }
+      ]
+    },
+    {
+      "id": "WON_302",
+      "dbf_id": 103109,
+      "name": "泥潭守护者",
+      "name_en": "Mire Keeper",
+      "text": "<b>抉择：</b>召唤一个2/2的泥浆怪；或者获得一个空的法力水晶。",
+      "text_en": "[x]<b>Choose One -</b> Summon a\n2/2 Slime; or Gain an\nempty Mana Crystal.",
+      "cost": 4,
+      "attack": 3,
+      "health": 4,
+      "type": "MINION",
+      "collectible": true,
+      "tags": {
+        "HEALTH": 4,
+        "ATK": 3,
+        "COST": 4,
+        "CARD_SET": 1898,
+        "CLASS": 2,
+        "CARDTYPE": 4,
+        "RARITY": 3,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "858": 38718
+      },
+      "card_set_id": 1898,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Zoltan Boros"
+        },
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "858",
+            "name": "38718",
+            "type": "Int",
+            "value": "38718"
+          },
+          "normalized_key": "858"
+        }
+      ]
+    },
+    {
+      "id": "WW_821",
+      "dbf_id": 101369,
+      "name": "巨龙传说",
+      "name_en": "Dragon Tales",
+      "text": "<b>抉择：</b>获取两张法力值消耗小于或等于（5）点的随机龙牌；或者获取两张法力值消耗大于（5）点的随机龙牌。",
+      "text_en": "<b>Choose One -</b> Get two random Dragons that cost (5) or less; or Get two that cost more than (5).",
+      "cost": 2,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": true,
+      "tags": {
+        "COST": 2,
+        "CARD_SET": 1892,
+        "CLASS": 2,
+        "CARDTYPE": 5,
+        "RARITY": 4,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1
+      },
+      "card_set_id": 1892,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Matt Dixon"
+        }
+      ]
+    },
+    {
+      "id": "YOD_001",
+      "dbf_id": 56057,
+      "name": "乘风而起",
+      "name_en": "Rising Winds",
+      "text": "<b>双生法术</b>\n<b>抉择：</b>抽一张牌；或者召唤一只3/2的鹰。",
+      "text_en": "<b>Twinspell</b>\n<b>Choose One -</b> Draw a card; or Summon a 3/2_Eagle.",
+      "cost": 2,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": true,
+      "tags": {
+        "COST": 2,
+        "CARD_SET": 1403,
+        "CLASS": 2,
+        "CARDTYPE": 5,
+        "RARITY": 1,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "TWINSPELL": 1
+      },
+      "card_set_id": 1403,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Zoltan Boros"
+        }
+      ]
+    },
+    {
+      "id": "YOG_529",
+      "dbf_id": 101566,
+      "name": "禁忌之果",
+      "name_en": "Forbidden Fruit",
+      "text": "消耗你所有的法力值。<b>抉择：</b>获得在本回合中的等量攻击力；或者获得双倍的护甲值。",
+      "text_en": "[x]Spend all your Mana.\n<b>Choose One -</b> Gain that\nmuch Attack this turn; or\ntwice as much Armor.",
+      "cost": null,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": true,
+      "tags": {
+        "CARD_SET": 1858,
+        "CLASS": 2,
+        "CARDTYPE": 5,
+        "RARITY": 3,
+        "COLLECTIBLE": 1,
+        "CHOOSE_ONE": 1,
+        "MINI_SET": 1
+      },
+      "card_set_id": 1858,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "BOSi Studio"
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "AT_042a",
+      "dbf_id": 2861,
+      "name": "雄狮形态",
+      "name_en": "Lion Form",
+      "text": "<b>冲锋</b>",
+      "text_en": "<b>Charge</b>",
+      "cost": 2,
+      "attack": 2,
+      "health": 1,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 1,
+        "ATK": 2,
+        "COST": 2,
+        "CARD_SET": 15,
+        "CHARGE": 1,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 1,
+        "1584": 1
+      },
+      "card_set_id": 15,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "1584",
+            "name": "1",
+            "type": "Int",
+            "value": "1"
+          },
+          "normalized_key": "1584"
+        }
+      ]
+    },
+    {
+      "id": "AT_042b",
+      "dbf_id": 2862,
+      "name": "黑豹形态",
+      "name_en": "Panther Form",
+      "text": "<b>潜行</b>",
+      "text_en": "<b>Stealth</b>",
+      "cost": 2,
+      "attack": 3,
+      "health": 2,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 2,
+        "ATK": 3,
+        "COST": 2,
+        "CARD_SET": 15,
+        "STEALTH": 1,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 1,
+        "1584": 1
+      },
+      "card_set_id": 15,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "1584",
+            "name": "1",
+            "type": "Int",
+            "value": "1"
+          },
+          "normalized_key": "1584"
+        }
+      ]
+    },
+    {
+      "id": "AT_042t",
+      "dbf_id": 2784,
+      "name": "刃牙德鲁伊",
+      "name_en": "Druid of the Saber",
+      "text": "<b>冲锋</b>",
+      "text_en": "<b>Charge</b>",
+      "cost": 2,
+      "attack": 2,
+      "health": 1,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 1,
+        "ATK": 2,
+        "COST": 2,
+        "CARD_SET": 15,
+        "CHARGE": 1,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 1,
+        "1584": 1
+      },
+      "card_set_id": 15,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "1584",
+            "name": "1",
+            "type": "Int",
+            "value": "1"
+          },
+          "normalized_key": "1584"
+        }
+      ]
+    },
+    {
+      "id": "AT_042t2",
+      "dbf_id": 2860,
+      "name": "刃牙德鲁伊",
+      "name_en": "Druid of the Saber",
+      "text": "<b>潜行</b>",
+      "text_en": "<b>Stealth</b>",
+      "cost": 2,
+      "attack": 3,
+      "health": 2,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 2,
+        "ATK": 3,
+        "COST": 2,
+        "CARD_SET": 15,
+        "STEALTH": 1,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 1,
+        "1584": 1
+      },
+      "card_set_id": 15,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "1584",
+            "name": "1",
+            "type": "Int",
+            "value": "1"
+          },
+          "normalized_key": "1584"
+        }
+      ]
+    },
+    {
+      "id": "AV_295a",
+      "dbf_id": 70321,
+      "name": "更多资源",
+      "name_en": "More Resources",
+      "text": "抽取你法力值消耗最低的牌。",
+      "text_en": "Draw your lowest Cost card.",
+      "cost": 2,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 2,
+        "CARD_SET": 1626,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 1626,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Zoltan Boros"
+        }
+      ]
+    },
+    {
+      "id": "AV_295b",
+      "dbf_id": 70322,
+      "name": "更多补给",
+      "name_en": "More Supplies",
+      "text": "抽取你法力值消耗最高的牌。",
+      "text_en": "Draw your highest Cost card.",
+      "cost": 2,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 2,
+        "CARD_SET": 1626,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 1626,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Zoltan Boros"
+        }
+      ]
+    },
+    {
+      "id": "BOT_422a",
+      "dbf_id": 49619,
+      "name": "施肥",
+      "name_en": "Old Growth",
+      "text": "使你的所有其他随从获得+1/+1。",
+      "text_en": "Give your other minions +1/+1.",
+      "cost": 6,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 6,
+        "CARD_SET": 1127,
+        "CLASS": 2,
+        "FACTION": 3,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 1127,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Zoltan Boros"
+        }
+      ]
+    },
+    {
+      "id": "BOT_422b",
+      "dbf_id": 49618,
+      "name": "新生幼苗",
+      "name_en": "New Growth",
+      "text": "召唤两个2/2的树人。",
+      "text_en": "Summon two 2/2 Treants.",
+      "cost": 6,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 6,
+        "CARD_SET": 1127,
+        "CLASS": 2,
+        "FACTION": 3,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 1127,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Zoltan Boros"
+        }
+      ]
+    },
+    {
+      "id": "BRM_010a",
+      "dbf_id": 2293,
+      "name": "火焰猎豹形态",
+      "name_en": "Firecat Form",
+      "text": "",
+      "text_en": "",
+      "cost": 3,
+      "attack": 5,
+      "health": 2,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 2,
+        "ATK": 5,
+        "COST": 3,
+        "CARD_SET": 14,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 1,
+        "1584": 1,
+        "2540": 1
+      },
+      "card_set_id": 14,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "1584",
+            "name": "1",
+            "type": "Int",
+            "value": "1"
+          },
+          "normalized_key": "1584"
+        },
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "2540",
+            "name": "1",
+            "type": "Int",
+            "value": "1"
+          },
+          "normalized_key": "2540"
+        }
+      ]
+    },
+    {
+      "id": "BRM_010b",
+      "dbf_id": 2294,
+      "name": "火鹰形态",
+      "name_en": "Fire Hawk Form",
+      "text": "",
+      "text_en": "",
+      "cost": 3,
+      "attack": 2,
+      "health": 5,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 5,
+        "ATK": 2,
+        "COST": 3,
+        "CARD_SET": 14,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 1,
+        "2540": 1
+      },
+      "card_set_id": 14,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "2540",
+            "name": "1",
+            "type": "Int",
+            "value": "1"
+          },
+          "normalized_key": "2540"
+        }
+      ]
+    },
+    {
+      "id": "BRM_010t",
+      "dbf_id": 2310,
+      "name": "烈焰德鲁伊",
+      "name_en": "Druid of the Flame",
+      "text": "",
+      "text_en": "",
+      "cost": 3,
+      "attack": 5,
+      "health": 2,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 2,
+        "ATK": 5,
+        "COST": 3,
+        "CARD_SET": 14,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 1,
+        "1584": 1,
+        "2540": 1
+      },
+      "card_set_id": 14,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Ben Zhang"
+        },
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "1584",
+            "name": "1",
+            "type": "Int",
+            "value": "1"
+          },
+          "normalized_key": "1584"
+        },
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "2540",
+            "name": "1",
+            "type": "Int",
+            "value": "1"
+          },
+          "normalized_key": "2540"
+        }
+      ]
+    },
+    {
+      "id": "BRM_010t2",
+      "dbf_id": 2311,
+      "name": "烈焰德鲁伊",
+      "name_en": "Druid of the Flame",
+      "text": "",
+      "text_en": "",
+      "cost": 3,
+      "attack": 2,
+      "health": 5,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 5,
+        "ATK": 2,
+        "COST": 3,
+        "CARD_SET": 14,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 1,
+        "2540": 1
+      },
+      "card_set_id": 14,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Hideaki Takamura"
+        },
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "2540",
+            "name": "1",
+            "type": "Int",
+            "value": "1"
+          },
+          "normalized_key": "2540"
+        }
+      ]
+    },
+    {
+      "id": "CFM_602a",
+      "dbf_id": 41409,
+      "name": "雕琢玉像",
+      "name_en": "Cut from Jade",
+      "text": "召唤一个{0}的<b>青玉魔像</b>。@召唤一个<b>青玉魔像</b>。",
+      "text_en": "Summon a{1} {0} <b>Jade Golem</b>.@Summon a <b>Jade Golem</b>.",
+      "cost": 1,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 1,
+        "CARD_SET": 25,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 25,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Studio Hive"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "441",
+            "name": "JADE_GOLEM",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "CFM_602b",
+      "dbf_id": 41408,
+      "name": "青玉秘藏",
+      "name_en": "Jade Stash",
+      "text": "将三张“青玉护符”洗入你的\n牌库。",
+      "text_en": "Shuffle 3 Jade Idols into your deck.",
+      "cost": 1,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 1,
+        "CARD_SET": 25,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 25,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Studio Hive"
+        }
+      ]
+    },
+    {
+      "id": "DEEP_027a",
+      "dbf_id": 102428,
+      "name": "碎裂形态",
+      "name_en": "Splintered Form",
+      "text": "弃两张牌。",
+      "text_en": "Discard 2 cards.",
+      "cost": 4,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 4,
+        "CARD_SET": 1892,
+        "CLASS": 2,
+        "CARDTYPE": 5,
+        "MULTIPLE_CLASSES": 258
+      },
+      "card_set_id": 1892,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Sergey Tsvelykh"
+        }
+      ]
+    },
+    {
+      "id": "DEEP_027b",
+      "dbf_id": 102430,
+      "name": "法力裂解",
+      "name_en": "Mana Disintegration",
+      "text": "摧毁你的一个法力水晶。",
+      "text_en": "Destroy one of your Mana Crystals.",
+      "cost": 4,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 4,
+        "CARD_SET": 1892,
+        "CLASS": 2,
+        "CARDTYPE": 5,
+        "MULTIPLE_CLASSES": 258
+      },
+      "card_set_id": 1892,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Sergey Tsvelykh"
+        }
+      ]
+    },
+    {
+      "id": "DEEP_027t",
+      "dbf_id": 102431,
+      "name": "暗石守卫",
+      "name_en": "Gloomstone Guardian",
+      "text": "<b>已锻造</b>。<b>嘲讽</b>",
+      "text_en": "<b>Forged</b>\n<b>Taunt</b>",
+      "cost": 4,
+      "attack": 6,
+      "health": 8,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 8,
+        "ATK": 6,
+        "COST": 4,
+        "CARD_SET": 1892,
+        "TAUNT": 1,
+        "CLASS": 2,
+        "CARDRACE": 18,
+        "CARDTYPE": 4,
+        "RARITY": 3,
+        "MULTIPLE_CLASSES": 258,
+        "FORGED": 1
+      },
+      "card_set_id": 1892,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Sergey Tsvelykh"
+        }
+      ]
+    },
+    {
+      "id": "DMF_061a",
+      "dbf_id": 61463,
+      "name": "摘取果实",
+      "name_en": "Prune the Fruit",
+      "text": "抽一张牌。",
+      "text_en": "Draw a card.",
+      "cost": 3,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 3,
+        "CARD_SET": 1466,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 1466,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "MAR Studio"
+        }
+      ]
+    },
+    {
+      "id": "DMF_061b",
+      "dbf_id": 61464,
+      "name": "挖掘树人",
+      "name_en": "Dig It Up",
+      "text": "召唤一个2/2的树人。",
+      "text_en": "Summon a 2/2 Treant.",
+      "cost": 3,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 3,
+        "CARD_SET": 1466,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 1466,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "MAR Studio"
+        }
+      ]
+    },
+    {
+      "id": "DMF_061t",
+      "dbf_id": 61466,
+      "name": "马戏团树艺师",
+      "name_en": "Faire Arborist",
+      "text": "<b>已腐蚀</b>\n<b>战吼：</b>召唤一个2/2的树人，抽一张牌。",
+      "text_en": "<b>Corrupted</b>\n<b>Battlecry:</b> Summon a 2/2 Treant. Draw a card.",
+      "cost": 3,
+      "attack": 2,
+      "health": 2,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 2,
+        "ATK": 2,
+        "COST": 3,
+        "CARD_SET": 1466,
+        "CLASS": 2,
+        "CARDTYPE": 4,
+        "RARITY": 1,
+        "BATTLECRY": 1,
+        "CORRUPTED_CARD": 1
+      },
+      "card_set_id": 1466,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "MAR Studio"
+        }
+      ]
+    },
+    {
+      "id": "DMF_061t2",
+      "dbf_id": 61465,
+      "name": "树人",
+      "name_en": "Treant",
+      "text": "",
+      "text_en": "",
+      "cost": 1,
+      "attack": 2,
+      "health": 2,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 2,
+        "ATK": 2,
+        "COST": 1,
+        "CARD_SET": 1466,
+        "CLASS": 2,
+        "CARDTYPE": 4,
+        "2831": 1
+      },
+      "card_set_id": 1466,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "MAR Studio"
+        },
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "2831",
+            "name": "1",
+            "type": "Int",
+            "value": "1"
+          },
+          "normalized_key": "2831"
+        }
+      ]
+    },
+    {
+      "id": "EX1_160a",
+      "dbf_id": 60,
+      "name": "召唤猎豹",
+      "name_en": "Summon a Panther",
+      "text": "召唤一只3/2的猎豹。",
+      "text_en": "Summon a 3/2 Panther.",
+      "cost": 2,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 2,
+        "CARD_SET": 3,
+        "CLASS": 2,
+        "FACTION": 3,
+        "CARDTYPE": 5,
+        "251": 1
+      },
+      "card_set_id": 3,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "MAR Studio"
+        },
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "251",
+            "name": "AttackVisualType",
+            "type": "Int",
+            "value": "1"
+          },
+          "normalized_key": "251"
+        }
+      ]
+    },
+    {
+      "id": "EX1_160b",
+      "dbf_id": 835,
+      "name": "兽群领袖",
+      "name_en": "Leader of the Pack",
+      "text": "使你所有的随从获得+1/+1。",
+      "text_en": "Give your minions +1/+1.",
+      "cost": 2,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 2,
+        "CARD_SET": 3,
+        "CLASS": 2,
+        "FACTION": 3,
+        "CARDTYPE": 5,
+        "251": 1
+      },
+      "card_set_id": 3,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "MAR Studio"
+        },
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "251",
+            "name": "AttackVisualType",
+            "type": "Int",
+            "value": "1"
+          },
+          "normalized_key": "251"
+        }
+      ]
+    },
+    {
+      "id": "EX1_160t",
+      "dbf_id": 812,
+      "name": "猎豹",
+      "name_en": "Panther",
+      "text": "",
+      "text_en": "",
+      "cost": 2,
+      "attack": 3,
+      "health": 2,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 2,
+        "ATK": 3,
+        "COST": 2,
+        "CARD_SET": 3,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "ENCHANTMENT_BIRTH_VISUAL": 1,
+        "ENCHANTMENT_IDLE_VISUAL": 1,
+        "1584": 1
+      },
+      "card_set_id": 3,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "1584",
+            "name": "1",
+            "type": "Int",
+            "value": "1"
+          },
+          "normalized_key": "1584"
+        }
+      ]
+    },
+    {
+      "id": "EX1_165a",
+      "dbf_id": 63,
+      "name": "猎豹形态",
+      "name_en": "Cat Form",
+      "text": "<b>突袭</b>",
+      "text_en": "<b>Rush</b>",
+      "cost": 6,
+      "attack": 7,
+      "health": 6,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 6,
+        "ATK": 7,
+        "COST": 6,
+        "CARD_SET": 3,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "FACTION": 3,
+        "CARDTYPE": 4,
+        "RARITY": 1,
+        "251": 1,
+        "RUSH": 1,
+        "1584": 1
+      },
+      "card_set_id": 3,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "251",
+            "name": "AttackVisualType",
+            "type": "Int",
+            "value": "1"
+          },
+          "normalized_key": "251"
+        },
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "1584",
+            "name": "1",
+            "type": "Int",
+            "value": "1"
+          },
+          "normalized_key": "1584"
+        }
+      ]
+    },
+    {
+      "id": "EX1_165b",
+      "dbf_id": 99,
+      "name": "熊形态",
+      "name_en": "Bear Form",
+      "text": "<b>嘲讽</b>",
+      "text_en": "<b>Taunt</b>",
+      "cost": 6,
+      "attack": 4,
+      "health": 9,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 9,
+        "ATK": 4,
+        "COST": 6,
+        "CARD_SET": 3,
+        "TAUNT": 1,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "FACTION": 3,
+        "CARDTYPE": 4,
+        "RARITY": 1,
+        "251": 1
+      },
+      "card_set_id": 3,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "251",
+            "name": "AttackVisualType",
+            "type": "Int",
+            "value": "1"
+          },
+          "normalized_key": "251"
+        }
+      ]
+    },
+    {
+      "id": "EX1_165t1",
+      "dbf_id": 1681,
+      "name": "利爪德鲁伊",
+      "name_en": "Druid of the Claw",
+      "text": "<b>突袭</b>",
+      "text_en": "<b>Rush</b>",
+      "cost": 6,
+      "attack": 7,
+      "health": 6,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 6,
+        "ATK": 7,
+        "COST": 6,
+        "CARD_SET": 3,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 1,
+        "RUSH": 1,
+        "1584": 1
+      },
+      "card_set_id": 3,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "1584",
+            "name": "1",
+            "type": "Int",
+            "value": "1"
+          },
+          "normalized_key": "1584"
+        }
+      ]
+    },
+    {
+      "id": "EX1_165t2",
+      "dbf_id": 1682,
+      "name": "利爪德鲁伊",
+      "name_en": "Druid of the Claw",
+      "text": "<b>嘲讽</b>",
+      "text_en": "<b>Taunt</b>",
+      "cost": 6,
+      "attack": 4,
+      "health": 9,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 9,
+        "ATK": 4,
+        "COST": 6,
+        "CARD_SET": 3,
+        "TAUNT": 1,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 1
+      },
+      "card_set_id": 3,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": []
+    },
+    {
+      "id": "EX1_166a",
+      "dbf_id": 987,
+      "name": "月火术",
+      "name_en": "Moonfire",
+      "text": "造成2点伤害。",
+      "text_en": "Deal 2 damage.",
+      "cost": 4,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 4,
+        "CARD_SET": 3,
+        "CLASS": 2,
+        "FACTION": 3,
+        "CARDTYPE": 5,
+        "251": 1
+      },
+      "card_set_id": 3,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "251",
+            "name": "AttackVisualType",
+            "type": "Int",
+            "value": "1"
+          },
+          "normalized_key": "251"
+        }
+      ]
+    },
+    {
+      "id": "EX1_166b",
+      "dbf_id": 321,
+      "name": "禁魔",
+      "name_en": "Dispel",
+      "text": "<b>沉默</b>一个随从。",
+      "text_en": "<b>Silence</b> a minion.",
+      "cost": 4,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 4,
+        "CARD_SET": 3,
+        "CLASS": 2,
+        "FACTION": 3,
+        "CARDTYPE": 5,
+        "251": 1,
+        "SILENCE": 1
+      },
+      "card_set_id": 3,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "251",
+            "name": "AttackVisualType",
+            "type": "Int",
+            "value": "1"
+          },
+          "normalized_key": "251"
+        }
+      ]
+    },
+    {
+      "id": "GIL_188a",
+      "dbf_id": 47048,
+      "name": "恐豹形态",
+      "name_en": "Dire Panther Form",
+      "text": "<b>突袭</b>",
+      "text_en": "<b>Rush</b>",
+      "cost": 3,
+      "attack": 4,
+      "health": 2,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 2,
+        "ATK": 4,
+        "COST": 3,
+        "CARD_SET": 1125,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 1,
+        "RUSH": 1,
+        "1584": 1
+      },
+      "card_set_id": 1125,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "L. Lullabi & K. Turovec"
+        },
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "1584",
+            "name": "1",
+            "type": "Int",
+            "value": "1"
+          },
+          "normalized_key": "1584"
+        }
+      ]
+    },
+    {
+      "id": "GIL_188b",
+      "dbf_id": 47049,
+      "name": "恐狼形态",
+      "name_en": "Dire Wolf Form",
+      "text": "<b>嘲讽</b>",
+      "text_en": "<b>Taunt</b>",
+      "cost": 3,
+      "attack": 2,
+      "health": 4,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 4,
+        "ATK": 2,
+        "COST": 3,
+        "CARD_SET": 1125,
+        "TAUNT": 1,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 1
+      },
+      "card_set_id": 1125,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "L. Lullabi & K. Turovec"
+        }
+      ]
+    },
+    {
+      "id": "GIL_188t",
+      "dbf_id": 48305,
+      "name": "镰刀德鲁伊",
+      "name_en": "Druid of the Scythe",
+      "text": "<b>突袭</b>",
+      "text_en": "<b>Rush</b>",
+      "cost": 3,
+      "attack": 4,
+      "health": 2,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 2,
+        "ATK": 4,
+        "COST": 3,
+        "CARD_SET": 1125,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 1,
+        "RUSH": 1,
+        "1584": 1
+      },
+      "card_set_id": 1125,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "L. Lullabi & K. Turovec"
+        },
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "1584",
+            "name": "1",
+            "type": "Int",
+            "value": "1"
+          },
+          "normalized_key": "1584"
+        }
+      ]
+    },
+    {
+      "id": "GIL_188t2",
+      "dbf_id": 48306,
+      "name": "镰刀德鲁伊",
+      "name_en": "Druid of the Scythe",
+      "text": "<b>嘲讽</b>",
+      "text_en": "<b>Taunt</b>",
+      "cost": 3,
+      "attack": 2,
+      "health": 4,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 4,
+        "ATK": 2,
+        "COST": 3,
+        "CARD_SET": 1125,
+        "TAUNT": 1,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 1
+      },
+      "card_set_id": 1125,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "L. Lullabi & K. Turovec"
+        }
+      ]
+    },
+    {
+      "id": "GIL_188t3",
+      "dbf_id": 48307,
+      "name": "镰刀德鲁伊",
+      "name_en": "Druid of the Scythe",
+      "text": "<b>突袭，嘲讽</b>",
+      "text_en": "<b>Rush</b>\n<b>Taunt</b>",
+      "cost": 3,
+      "attack": 4,
+      "health": 4,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 4,
+        "ATK": 4,
+        "COST": 3,
+        "CARD_SET": 1125,
+        "TAUNT": 1,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 1,
+        "RUSH": 1,
+        "1584": 1
+      },
+      "card_set_id": 1125,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "L. Lullabi & K. Turovec"
+        },
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "1584",
+            "name": "1",
+            "type": "Int",
+            "value": "1"
+          },
+          "normalized_key": "1584"
+        }
+      ]
+    },
+    {
+      "id": "GVG_030a",
+      "dbf_id": 2195,
+      "name": "攻击模式",
+      "name_en": "Attack Mode",
+      "text": "+1攻击力。",
+      "text_en": "+1 Attack.",
+      "cost": 2,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 2,
+        "CARD_SET": 13,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 13,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": []
+    },
+    {
+      "id": "GVG_030b",
+      "dbf_id": 2197,
+      "name": "坦克模式",
+      "name_en": "Tank Mode",
+      "text": "+1生命值。",
+      "text_en": "+1 Health.",
+      "cost": 2,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 2,
+        "CARD_SET": 13,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 13,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": []
+    },
+    {
+      "id": "GVG_032a",
+      "dbf_id": 2226,
+      "name": "水晶赠礼",
+      "name_en": "Gift of Mana",
+      "text": "使每个玩家获得一个法力水晶。",
+      "text_en": "Give each player a Mana Crystal.",
+      "cost": 3,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 3,
+        "CARD_SET": 13,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 13,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": []
+    },
+    {
+      "id": "GVG_032b",
+      "dbf_id": 2227,
+      "name": "卡牌赠礼",
+      "name_en": "Gift of Cards",
+      "text": "每个玩家抽一张牌。",
+      "text_en": "Each player draws a card.",
+      "cost": 3,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 3,
+        "CARD_SET": 13,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 13,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": []
+    },
+    {
+      "id": "ICC_047a",
+      "dbf_id": 43437,
+      "name": "生长",
+      "name_en": "Growth",
+      "text": "<b>亡语：</b>使所有随从获得+2/+2。",
+      "text_en": "<b>Deathrattle:</b> Give all minions +2/+2.",
+      "cost": 5,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 5,
+        "CARD_SET": 1001,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 1001,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": []
+    },
+    {
+      "id": "ICC_047b",
+      "dbf_id": 43436,
+      "name": "凋零",
+      "name_en": "Decay",
+      "text": "<b>亡语：</b>对所有随从造成3点\n伤害。",
+      "text_en": "<b>Deathrattle:</b> Deal 3 damage to all minions.",
+      "cost": 5,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 5,
+        "CARD_SET": 1001,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 1001,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": []
+    },
+    {
+      "id": "ICC_047t",
+      "dbf_id": 43430,
+      "name": "命运织网蛛",
+      "name_en": "Fatespinner",
+      "text": "<b>秘密亡语：</b>对所有随从造成3点伤害；\n或者使所有随从获得+2/+2。@<b>秘密亡语：</b>使所有随从获得+2/+2。@<b>秘密亡语：</b>对所有随从造成3点伤害。",
+      "text_en": "<b>Secret Deathrattle:</b> Deal 3 damage to all minions; or Give them +2/+2.@<b>Secret Deathrattle:</b> Give +2/+2 to all minions.@<b>Secret Deathrattle:</b> Deal 3 damage to all minions.",
+      "cost": 5,
+      "attack": 5,
+      "health": 3,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 3,
+        "ATK": 5,
+        "COST": 5,
+        "CARD_SET": 1001,
+        "CLASS": 2,
+        "CARDRACE": 11,
+        "CARDTYPE": 4,
+        "RARITY": 4
+      },
+      "card_set_id": 1001,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": []
+    },
+    {
+      "id": "ICC_047t2",
+      "dbf_id": 43431,
+      "name": "命运织网蛛",
+      "name_en": "Fatespinner",
+      "text": "<b>亡语：</b>对所有随从造成3点伤害，并使所有随从获得+2/+2。",
+      "text_en": "<b>Deathrattle:</b> Deal 3 damage to all minions and give them +2/+2.",
+      "cost": 5,
+      "attack": 5,
+      "health": 3,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 3,
+        "ATK": 5,
+        "COST": 5,
+        "CARD_SET": 1001,
+        "CLASS": 2,
+        "CARDRACE": 11,
+        "CARDTYPE": 4,
+        "RARITY": 4,
+        "DEATHRATTLE": 1
+      },
+      "card_set_id": 1001,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": []
+    },
+    {
+      "id": "ICC_051a",
+      "dbf_id": 46048,
+      "name": "蜘蛛形态",
+      "name_en": "Spider Form",
+      "text": "<b>剧毒</b>",
+      "text_en": "<b>Poisonous</b>",
+      "cost": 2,
+      "attack": 1,
+      "health": 2,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 2,
+        "ATK": 1,
+        "COST": 2,
+        "CARD_SET": 1001,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 3,
+        "POISONOUS": 1
+      },
+      "card_set_id": 1001,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Zoltan Boros"
+        }
+      ]
+    },
+    {
+      "id": "ICC_051b",
+      "dbf_id": 46049,
+      "name": "甲虫形态",
+      "name_en": "Scarab Form",
+      "text": "<b>嘲讽</b>",
+      "text_en": "<b>Taunt</b>",
+      "cost": 2,
+      "attack": 1,
+      "health": 5,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 5,
+        "ATK": 1,
+        "COST": 2,
+        "CARD_SET": 1001,
+        "TAUNT": 1,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 3
+      },
+      "card_set_id": 1001,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Zoltan Boros"
+        }
+      ]
+    },
+    {
+      "id": "ICC_051t",
+      "dbf_id": 42650,
+      "name": "虫群德鲁伊",
+      "name_en": "Druid of the Swarm",
+      "text": "<b>剧毒</b>",
+      "text_en": "<b>Poisonous</b>",
+      "cost": 2,
+      "attack": 1,
+      "health": 2,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 2,
+        "ATK": 1,
+        "COST": 2,
+        "CARD_SET": 1001,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 3,
+        "POISONOUS": 1
+      },
+      "card_set_id": 1001,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": []
+    },
+    {
+      "id": "ICC_051t2",
+      "dbf_id": 46008,
+      "name": "虫群德鲁伊",
+      "name_en": "Druid of the Swarm",
+      "text": "<b>嘲讽</b>",
+      "text_en": "<b>Taunt</b>",
+      "cost": 2,
+      "attack": 1,
+      "health": 5,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 5,
+        "ATK": 1,
+        "COST": 2,
+        "CARD_SET": 1001,
+        "TAUNT": 1,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 3
+      },
+      "card_set_id": 1001,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": []
+    },
+    {
+      "id": "ICC_051t3",
+      "dbf_id": 46009,
+      "name": "虫群德鲁伊",
+      "name_en": "Druid of the Swarm",
+      "text": "<b>嘲讽</b>\n<b>剧毒</b>",
+      "text_en": "<b>Taunt</b>\n<b>Poisonous</b>",
+      "cost": 2,
+      "attack": 1,
+      "health": 5,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 5,
+        "ATK": 1,
+        "COST": 2,
+        "CARD_SET": 1001,
+        "TAUNT": 1,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 3,
+        "POISONOUS": 1
+      },
+      "card_set_id": 1001,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Zoltan Boros"
+        }
+      ]
+    },
+    {
+      "id": "ICC_832a",
+      "dbf_id": 45303,
+      "name": "甲虫瘟疫",
+      "name_en": "Scarab Plague",
+      "text": "召唤两只1/5并具有<b>嘲讽</b>的\n甲虫。",
+      "text_en": "Summon two 1/5 Scarabs with <b>Taunt</b>.",
+      "cost": 7,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 7,
+        "CARD_SET": 1001,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 1001,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "190",
+            "name": "TAUNT",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ICC_832b",
+      "dbf_id": 45300,
+      "name": "蜘蛛瘟疫",
+      "name_en": "Spider Plague",
+      "text": "召唤两只1/2并具有<b>剧毒</b>的\n蜘蛛。",
+      "text_en": "[x]Summon two 1/2\nSpiders with <b>Poisonous</b>.",
+      "cost": 7,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 7,
+        "CARD_SET": 1001,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 1001,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "363",
+            "name": "POISONOUS",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ICC_832p",
+      "dbf_id": 43182,
+      "name": "瘟疫领主",
+      "name_en": "Plague Lord",
+      "text": "<b>抉择：</b>在本回合中获得+$a3攻击力；或者获得+$d3点护甲值。",
+      "text_en": "<b>Choose One -</b>\n+$a3 Attack this turn;\nor Gain $d3 Armor.",
+      "cost": 2,
+      "attack": null,
+      "health": null,
+      "type": "HERO_POWER",
+      "collectible": false,
+      "tags": {
+        "COST": 2,
+        "CARD_SET": 1001,
+        "CLASS": 12,
+        "CARDTYPE": 10,
+        "CHOOSE_ONE": 1
+      },
+      "card_set_id": 1001,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": []
+    },
+    {
+      "id": "ICC_832pa",
+      "dbf_id": 46050,
+      "name": "甲虫硬壳",
+      "name_en": "Scarab Shell",
+      "text": "+$d3护甲值。",
+      "text_en": "+$d3 Armor.",
+      "cost": 2,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 2,
+        "CARD_SET": 1001,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 1001,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": []
+    },
+    {
+      "id": "ICC_832pb",
+      "dbf_id": 46051,
+      "name": "蜘蛛毒牙",
+      "name_en": "Spider Fangs",
+      "text": "+$a3攻击力。",
+      "text_en": "+$a3 Attack.",
+      "cost": 2,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 2,
+        "CARD_SET": 1001,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 1001,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": []
+    },
+    {
+      "id": "ICC_832t3",
+      "dbf_id": 45302,
+      "name": "冰霜寡妇蛛",
+      "name_en": "Frost Widow",
+      "text": "<b>剧毒</b>",
+      "text_en": "<b>Poisonous</b>",
+      "cost": 1,
+      "attack": 1,
+      "health": 2,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 2,
+        "ATK": 1,
+        "COST": 1,
+        "CARD_SET": 1001,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "POISONOUS": 1
+      },
+      "card_set_id": 1001,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Slawomir Maniak"
+        }
+      ]
+    },
+    {
+      "id": "ICC_832t4",
+      "dbf_id": 45301,
+      "name": "硬壳圣甲虫",
+      "name_en": "Scarab Beetle",
+      "text": "<b>嘲讽</b>",
+      "text_en": "<b>Taunt</b>",
+      "cost": 2,
+      "attack": 1,
+      "health": 5,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 5,
+        "ATK": 1,
+        "COST": 2,
+        "CARD_SET": 1001,
+        "TAUNT": 1,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4
+      },
+      "card_set_id": 1001,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": []
+    },
+    {
+      "id": "JAM_026a",
+      "dbf_id": 95400,
+      "name": "抚慰弦律",
+      "name_en": "Soothing Melody",
+      "text": "复原你的英雄技能。",
+      "text_en": "[x]Refresh your Hero Power.",
+      "cost": 2,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 2,
+        "CARD_SET": 1809,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 1809,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Melvin Chan"
+        }
+      ]
+    },
+    {
+      "id": "JAM_026b",
+      "dbf_id": 95403,
+      "name": "励志歌词",
+      "name_en": "Inspirational Lyrics",
+      "text": "你的下一个英雄技能的法力值消耗为（0）点。",
+      "text_en": "Your next Hero Power costs (0).",
+      "cost": 2,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 2,
+        "CARD_SET": 1809,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 1809,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Melvin Chan"
+        }
+      ]
+    },
+    {
+      "id": "JAM_027a",
+      "dbf_id": 98414,
+      "name": "佐克无敌！",
+      "name_en": "Zok Rocks!",
+      "text": "使一个友方随从获得+2攻击力和<b>突袭</b>。",
+      "text_en": "Give a friendly minion +2 Attack and <b>Rush</b>.",
+      "cost": 2,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 2,
+        "CARD_SET": 1809,
+        "CLASS": 6,
+        "CARDTYPE": 5,
+        "MULTIPLE_CLASSES": 34,
+        "MINI_SET": 1
+      },
+      "card_set_id": 1809,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Mauricio Herrera"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "791",
+            "name": "RUSH",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "JAM_027b",
+      "dbf_id": 98415,
+      "name": "毒花少年！",
+      "name_en": "Poison Bloom!",
+      "text": "使一个友方随从获得+2生命值和<b>吸血</b>。",
+      "text_en": "[x]Give a friendly minion\n+2 Health and <b>Lifesteal</b>.",
+      "cost": 2,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 2,
+        "CARD_SET": 1809,
+        "CLASS": 6,
+        "CARDTYPE": 5,
+        "MULTIPLE_CLASSES": 34,
+        "MINI_SET": 1
+      },
+      "card_set_id": 1809,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Mauricio Herrera"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "685",
+            "name": "LIFESTEAL",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "LOE_115a",
+      "dbf_id": 38112,
+      "name": "冲破束缚",
+      "name_en": "Break Free",
+      "text": "<b>发现</b>一张随从牌。",
+      "text_en": "<b>Discover</b> a minion.",
+      "cost": 1,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 1,
+        "CARD_SET": 20,
+        "CLASS": 2,
+        "CARDTYPE": 5,
+        "DISCOVER": 1,
+        "USE_DISCOVER_VISUALS": 1
+      },
+      "card_set_id": 20,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "A. J. Nazzaro"
+        }
+      ]
+    },
+    {
+      "id": "LOE_115b",
+      "dbf_id": 38113,
+      "name": "梦醒时分",
+      "name_en": "Awakened",
+      "text": "<b>发现</b>一张法术牌。",
+      "text_en": "<b>Discover</b> a spell.",
+      "cost": 1,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 1,
+        "CARD_SET": 20,
+        "CLASS": 2,
+        "CARDTYPE": 5,
+        "DISCOVER": 1,
+        "USE_DISCOVER_VISUALS": 1
+      },
+      "card_set_id": 20,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "A. J. Nazzaro"
+        }
+      ]
+    },
+    {
+      "id": "MAW_025a",
+      "dbf_id": 79758,
+      "name": "有罪！",
+      "name_en": "Guilty!",
+      "text": "<b>沉默</b>一个随从。",
+      "text_en": "<b>Silence</b> a minion.",
+      "cost": 2,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 2,
+        "CARD_SET": 1691,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 1691,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Alex Stone"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "339",
+            "name": "SILENCE",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "MAW_025b",
+      "dbf_id": 79759,
+      "name": "无罪！",
+      "name_en": "Innocent!",
+      "text": "在本回合中，使一个随从获得\n<b>免疫</b>。",
+      "text_en": "Give a minion <b>Immune</b> this turn.",
+      "cost": 2,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 2,
+        "CARD_SET": 1691,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 1691,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Alex Stone"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "240",
+            "name": "IMMUNE",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "NEW1_008a",
+      "dbf_id": 313,
+      "name": "古老的教诲",
+      "name_en": "Ancient Teachings",
+      "text": "抽两张牌。",
+      "text_en": "Draw 2 cards.",
+      "cost": 7,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 7,
+        "CARD_SET": 3,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 3,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": []
+    },
+    {
+      "id": "NEW1_008b",
+      "dbf_id": 209,
+      "name": "古老的秘密",
+      "name_en": "Ancient Secrets",
+      "text": "恢复7点生命值。",
+      "text_en": "Restore 7 Health.",
+      "cost": 7,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 7,
+        "CARD_SET": 3,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 3,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": []
+    },
+    {
+      "id": "OG_044a",
+      "dbf_id": 38319,
+      "name": "利爪德鲁伊",
+      "name_en": "Druid of the Claw",
+      "text": "<b>突袭</b>，<b>嘲讽</b>",
+      "text_en": "<b>Rush</b>\n<b>Taunt</b>",
+      "cost": 6,
+      "attack": 7,
+      "health": 9,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 9,
+        "ATK": 7,
+        "COST": 6,
+        "CARD_SET": 3,
+        "TAUNT": 1,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 1,
+        "RUSH": 1,
+        "1584": 1
+      },
+      "card_set_id": 3,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "1584",
+            "name": "1",
+            "type": "Int",
+            "value": "1"
+          },
+          "normalized_key": "1584"
+        }
+      ]
+    },
+    {
+      "id": "OG_044b",
+      "dbf_id": 38320,
+      "name": "烈焰德鲁伊",
+      "name_en": "Druid of the Flame",
+      "text": "",
+      "text_en": "",
+      "cost": 3,
+      "attack": 5,
+      "health": 5,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 5,
+        "ATK": 5,
+        "COST": 3,
+        "CARD_SET": 14,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 1,
+        "1584": 1,
+        "2540": 1
+      },
+      "card_set_id": 14,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "1584",
+            "name": "1",
+            "type": "Int",
+            "value": "1"
+          },
+          "normalized_key": "1584"
+        },
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "2540",
+            "name": "1",
+            "type": "Int",
+            "value": "1"
+          },
+          "normalized_key": "2540"
+        }
+      ]
+    },
+    {
+      "id": "OG_044c",
+      "dbf_id": 38321,
+      "name": "刃牙德鲁伊",
+      "name_en": "Druid of the Saber",
+      "text": "<b>冲锋，潜行</b>",
+      "text_en": "<b>Charge</b>\n<b>Stealth</b>",
+      "cost": 2,
+      "attack": 3,
+      "health": 2,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 2,
+        "ATK": 3,
+        "COST": 2,
+        "CARD_SET": 15,
+        "STEALTH": 1,
+        "CHARGE": 1,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 1,
+        "1584": 1
+      },
+      "card_set_id": 15,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "1584",
+            "name": "1",
+            "type": "Int",
+            "value": "1"
+          },
+          "normalized_key": "1584"
+        }
+      ]
+    },
+    {
+      "id": "OG_047a",
+      "dbf_id": 38332,
+      "name": "脊刺异变",
+      "name_en": "Evolve Spines",
+      "text": "在本回合中，使你的英雄获得+4攻击力。",
+      "text_en": "Give your hero +4 Attack this turn.",
+      "cost": 3,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 3,
+        "CARD_SET": 21,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 21,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Alex Alexandrov"
+        }
+      ]
+    },
+    {
+      "id": "OG_047b",
+      "dbf_id": 38333,
+      "name": "鳞甲异变",
+      "name_en": "Evolve Scales",
+      "text": "获得8点护甲值。",
+      "text_en": "Gain 8 Armor.",
+      "cost": 3,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 3,
+        "CARD_SET": 21,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 21,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Alex Alexandrov"
+        }
+      ]
+    },
+    {
+      "id": "OG_202a",
+      "dbf_id": 38716,
+      "name": "亚煞极之力",
+      "name_en": "Y'Shaarj's Strength",
+      "text": "召唤一个2/2的泥浆怪。",
+      "text_en": "Summon a 2/2 Slime.",
+      "cost": 4,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 4,
+        "CARD_SET": 21,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 21,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "L. Lullabi & S. Srisuwan"
+        }
+      ]
+    },
+    {
+      "id": "OG_202b",
+      "dbf_id": 38717,
+      "name": "尤格-萨隆之赐",
+      "name_en": "Yogg-Saron's Magic",
+      "text": "获得一个空的法力水晶。",
+      "text_en": "Gain an empty Mana Crystal.",
+      "cost": 4,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 4,
+        "CARD_SET": 21,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 21,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "L. Lullabi & S. Srisuwan"
+        }
+      ]
+    },
+    {
+      "id": "OG_202c",
+      "dbf_id": 38921,
+      "name": "泥浆怪",
+      "name_en": "Slime",
+      "text": "",
+      "text_en": "",
+      "cost": 2,
+      "attack": 2,
+      "health": 2,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 2,
+        "ATK": 2,
+        "COST": 2,
+        "CARD_SET": 21,
+        "CLASS": 2,
+        "CARDTYPE": 4
+      },
+      "card_set_id": 21,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Anton Kagounkina"
+        }
+      ]
+    },
+    {
+      "id": "RLK_654a",
+      "dbf_id": 86224,
+      "name": "甲虫汁液",
+      "name_en": "Beetle Juice",
+      "text": "获得12点护甲值。",
+      "text_en": "Gain 12 Armor.",
+      "cost": 5,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 5,
+        "CARD_SET": 1776,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 1776,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Mooncolony"
+        }
+      ]
+    },
+    {
+      "id": "RLK_654b",
+      "dbf_id": 86225,
+      "name": "爬虫点心",
+      "name_en": "Bug Snacks",
+      "text": "召唤两只3/3并具有<b>嘲讽</b>的甲虫。",
+      "text_en": "Summon two 3/3 Beetles with <b>Taunt</b>.",
+      "cost": 5,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 5,
+        "CARD_SET": 1776,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 1776,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Mooncolony"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "190",
+            "name": "TAUNT",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "RLK_654t",
+      "dbf_id": 86175,
+      "name": "甲虫",
+      "name_en": "Beetle",
+      "text": "<b>嘲讽</b>",
+      "text_en": "<b>Taunt</b>",
+      "cost": 3,
+      "attack": 3,
+      "health": 3,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 3,
+        "ATK": 3,
+        "COST": 3,
+        "CARD_SET": 1776,
+        "TAUNT": 1,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4
+      },
+      "card_set_id": 1776,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Mooncolony"
+        }
+      ]
+    },
+    {
+      "id": "TOY_801a",
+      "dbf_id": 104585,
+      "name": "悉心栽培",
+      "name_en": "Cultivate",
+      "text": "抽一张法术牌。",
+      "text_en": "Draw a spell.",
+      "cost": 4,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 4,
+        "CARD_SET": 1897,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 1897,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Mooncolony"
+        }
+      ]
+    },
+    {
+      "id": "TOY_801b",
+      "dbf_id": 104586,
+      "name": "绒草生长",
+      "name_en": "Seedling Growth",
+      "text": "获得<b>法术伤害+1</b>。",
+      "text_en": "Gain <b>Spell Damage +1</b>.",
+      "cost": 4,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 4,
+        "CARD_SET": 1897,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 1897,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Mooncolony"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "192",
+            "name": "SPELLPOWER",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TOY_801t",
+      "dbf_id": 104590,
+      "name": "绿植幼龙",
+      "name_en": "Chia Drake",
+      "text": "<b>微型</b>\n<b>抉择：</b>获得<b>法术伤害+1</b>；或者抽一张法术牌。",
+      "text_en": "<b>Mini</b>\n<b>Choose One -</b> Gain\n<b>Spell Damage +1</b>; or\nDraw a spell.",
+      "cost": 1,
+      "attack": 1,
+      "health": 1,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 1,
+        "ATK": 1,
+        "COST": 1,
+        "CARD_SET": 1897,
+        "CLASS": 2,
+        "CARDRACE": 24,
+        "CARDTYPE": 4,
+        "RARITY": 3,
+        "CHOOSE_ONE": 1,
+        "MINI": 1
+      },
+      "card_set_id": 1897,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "192",
+            "name": "SPELLPOWER",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "TRL_343at1",
+      "dbf_id": 43306,
+      "name": "甲龙",
+      "name_en": "Ankylodon",
+      "text": "<b>嘲讽</b>",
+      "text_en": "<b>Taunt</b>",
+      "cost": 3,
+      "attack": 1,
+      "health": 6,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 6,
+        "ATK": 1,
+        "COST": 3,
+        "ELITE": 1,
+        "CARD_SET": 1129,
+        "TAUNT": 1,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 5
+      },
+      "card_set_id": 1129,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Zoltan Boros"
+        }
+      ]
+    },
+    {
+      "id": "TRL_343at2",
+      "dbf_id": 54599,
+      "name": "战争德鲁伊罗缇",
+      "name_en": "Wardruid Loti",
+      "text": "<b>嘲讽</b>",
+      "text_en": "<b>Taunt</b>",
+      "cost": 3,
+      "attack": 1,
+      "health": 6,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 6,
+        "ATK": 1,
+        "COST": 3,
+        "ELITE": 1,
+        "CARD_SET": 1129,
+        "TAUNT": 1,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 5
+      },
+      "card_set_id": 1129,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": []
+    },
+    {
+      "id": "TRL_343bt1",
+      "dbf_id": 43307,
+      "name": "剜齿虎",
+      "name_en": "Sabertusk",
+      "text": "<b>突袭</b>",
+      "text_en": "<b>Rush</b>",
+      "cost": 3,
+      "attack": 4,
+      "health": 2,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 2,
+        "ATK": 4,
+        "COST": 3,
+        "ELITE": 1,
+        "CARD_SET": 1129,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 5,
+        "RUSH": 1
+      },
+      "card_set_id": 1129,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Zoltan Boros"
+        }
+      ]
+    },
+    {
+      "id": "TRL_343bt2",
+      "dbf_id": 54600,
+      "name": "战争德鲁伊罗缇",
+      "name_en": "Wardruid Loti",
+      "text": "<b>突袭</b>",
+      "text_en": "<b>Rush</b>",
+      "cost": 3,
+      "attack": 4,
+      "health": 2,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 2,
+        "ATK": 4,
+        "COST": 3,
+        "ELITE": 1,
+        "CARD_SET": 1129,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 5,
+        "RUSH": 1
+      },
+      "card_set_id": 1129,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": []
+    },
+    {
+      "id": "TRL_343ct1",
+      "dbf_id": 43311,
+      "name": "翼手龙",
+      "name_en": "Pterrordax",
+      "text": "<b>法术伤害+1</b>",
+      "text_en": "<b>Spell Damage +1</b>",
+      "cost": 3,
+      "attack": 1,
+      "health": 4,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 4,
+        "ATK": 1,
+        "COST": 3,
+        "ELITE": 1,
+        "CARD_SET": 1129,
+        "SPELLPOWER": 1,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 5
+      },
+      "card_set_id": 1129,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Zoltan Boros"
+        }
+      ]
+    },
+    {
+      "id": "TRL_343ct2",
+      "dbf_id": 54601,
+      "name": "战争德鲁伊罗缇",
+      "name_en": "Wardruid Loti",
+      "text": "<b>法术伤害+1</b>",
+      "text_en": "<b>Spell Damage +1</b>",
+      "cost": 3,
+      "attack": 1,
+      "health": 4,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 4,
+        "ATK": 1,
+        "COST": 3,
+        "ELITE": 1,
+        "CARD_SET": 1129,
+        "SPELLPOWER": 1,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 5
+      },
+      "card_set_id": 1129,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": []
+    },
+    {
+      "id": "TRL_343dt1",
+      "dbf_id": 43314,
+      "name": "暴掠龙",
+      "name_en": "Ravasaur",
+      "text": "<b>剧毒</b>\n<b>潜行</b>",
+      "text_en": "<b>Poisonous</b>, <b>Stealth</b>",
+      "cost": 3,
+      "attack": 1,
+      "health": 2,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 2,
+        "ATK": 1,
+        "COST": 3,
+        "ELITE": 1,
+        "CARD_SET": 1129,
+        "STEALTH": 1,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 5,
+        "POISONOUS": 1
+      },
+      "card_set_id": 1129,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Zoltan Boros"
+        }
+      ]
+    },
+    {
+      "id": "TRL_343dt2",
+      "dbf_id": 54602,
+      "name": "战争德鲁伊罗缇",
+      "name_en": "Wardruid Loti",
+      "text": "<b>剧毒</b>\n<b>潜行</b>",
+      "text_en": "<b>Poisonous</b>, <b>Stealth</b>",
+      "cost": 3,
+      "attack": 1,
+      "health": 2,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 2,
+        "ATK": 1,
+        "COST": 3,
+        "ELITE": 1,
+        "CARD_SET": 1129,
+        "STEALTH": 1,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 5,
+        "POISONOUS": 1
+      },
+      "card_set_id": 1129,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": []
+    },
+    {
+      "id": "TRL_343et1",
+      "dbf_id": 43315,
+      "name": "战争德鲁伊罗缇",
+      "name_en": "Wardruid Loti",
+      "text": "<b>嘲讽，突袭，剧毒，潜行，法术伤害+1</b>",
+      "text_en": "<b>Taunt</b>, <b>Rush</b>, <b>Poisonous</b>, <b>Stealth</b>, <b>Spell Damage +1</b>",
+      "cost": 3,
+      "attack": 4,
+      "health": 6,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 6,
+        "ATK": 4,
+        "COST": 3,
+        "ELITE": 1,
+        "CARD_SET": 1129,
+        "TAUNT": 1,
+        "STEALTH": 1,
+        "SPELLPOWER": 1,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 5,
+        "POISONOUS": 1,
+        "RUSH": 1
+      },
+      "card_set_id": 1129,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Zoltan Boros"
+        }
+      ]
+    },
+    {
+      "id": "TTN_926a",
+      "dbf_id": 98360,
+      "name": "树人生长",
+      "name_en": "Treant Growth",
+      "text": "召唤三个2/2的树人。",
+      "text_en": "Summon three\n2/2 Treants.",
+      "cost": 7,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 7,
+        "CARD_SET": 1858,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 1858,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Edgar Hidalgo"
+        }
+      ]
+    },
+    {
+      "id": "TTN_926b",
+      "dbf_id": 98362,
+      "name": "古树生长",
+      "name_en": "Ancient Growth",
+      "text": "将你的树人变形成为5/5并具有<b>嘲讽</b>的古树。",
+      "text_en": "Transform your Treants into 5/5 Ancients\nwith <b>Taunt</b>.",
+      "cost": 7,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 7,
+        "CARD_SET": 1858,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 1858,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Edgar Hidalgo"
+        },
+        {
+          "tag": "ReferencedTag",
+          "attributes": {
+            "enumID": "190",
+            "name": "TAUNT",
+            "type": "Int",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ULD_292a",
+      "dbf_id": 54581,
+      "name": "专注爆发",
+      "name_en": "Focused Burst",
+      "text": "获得+2/+2。",
+      "text_en": "Gain +2/+2.",
+      "cost": 5,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 5,
+        "CARD_SET": 1158,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 1158,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "MAR Studio"
+        }
+      ]
+    },
+    {
+      "id": "ULD_292b",
+      "dbf_id": 54582,
+      "name": "分流出击",
+      "name_en": "Divide and Conquer",
+      "text": "召唤一个本随从的复制。",
+      "text_en": "Summon a copy of this_minion.",
+      "cost": 5,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 5,
+        "CARD_SET": 1158,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 1158,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "MAR Studio"
+        }
+      ]
+    },
+    {
+      "id": "UNG_101a",
+      "dbf_id": 40977,
+      "name": "迅猛龙形态",
+      "name_en": "Raptor Form",
+      "text": "<b>潜行</b>",
+      "text_en": "<b>Stealth</b>",
+      "cost": 4,
+      "attack": 5,
+      "health": 3,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 3,
+        "ATK": 5,
+        "COST": 4,
+        "CARD_SET": 27,
+        "STEALTH": 1,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 3
+      },
+      "card_set_id": 27,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Matt Dixon"
+        }
+      ]
+    },
+    {
+      "id": "UNG_101b",
+      "dbf_id": 40978,
+      "name": "恐角龙形态",
+      "name_en": "Direhorn Form",
+      "text": "<b>嘲讽</b>",
+      "text_en": "<b>Taunt</b>",
+      "cost": 4,
+      "attack": 3,
+      "health": 5,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 5,
+        "ATK": 3,
+        "COST": 4,
+        "CARD_SET": 27,
+        "TAUNT": 1,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 3
+      },
+      "card_set_id": 27,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Matt Dixon"
+        }
+      ]
+    },
+    {
+      "id": "UNG_101t",
+      "dbf_id": 40974,
+      "name": "变形神龟",
+      "name_en": "Shellshifter",
+      "text": "<b>潜行</b>",
+      "text_en": "<b>Stealth</b>",
+      "cost": 4,
+      "attack": 5,
+      "health": 3,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 3,
+        "ATK": 5,
+        "COST": 4,
+        "CARD_SET": 27,
+        "STEALTH": 1,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 3
+      },
+      "card_set_id": 27,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Matt Dixon"
+        }
+      ]
+    },
+    {
+      "id": "UNG_101t2",
+      "dbf_id": 40975,
+      "name": "变形神龟",
+      "name_en": "Shellshifter",
+      "text": "<b>嘲讽</b>",
+      "text_en": "<b>Taunt</b>",
+      "cost": 4,
+      "attack": 3,
+      "health": 5,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 5,
+        "ATK": 3,
+        "COST": 4,
+        "CARD_SET": 27,
+        "TAUNT": 1,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 3
+      },
+      "card_set_id": 27,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Matt Dixon"
+        }
+      ]
+    },
+    {
+      "id": "UNG_101t3",
+      "dbf_id": 40976,
+      "name": "变形神龟",
+      "name_en": "Shellshifter",
+      "text": "<b>潜行</b>\n<b>嘲讽</b>",
+      "text_en": "<b>Stealth</b>\n<b>Taunt</b>",
+      "cost": 4,
+      "attack": 5,
+      "health": 5,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 5,
+        "ATK": 5,
+        "COST": 4,
+        "CARD_SET": 27,
+        "TAUNT": 1,
+        "STEALTH": 1,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4,
+        "RARITY": 3
+      },
+      "card_set_id": 27,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Matt Dixon"
+        }
+      ]
+    },
+    {
+      "id": "WW_821t1",
+      "dbf_id": 102003,
+      "name": "精炼简洁",
+      "name_en": "Short Stories",
+      "text": "获取两张法力值消耗小于或等于（5）点的随机龙牌。",
+      "text_en": "Get two random Dragons that cost\n(5) or less.",
+      "cost": 2,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 2,
+        "CARD_SET": 1892,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 1892,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Matt Dixon"
+        }
+      ]
+    },
+    {
+      "id": "WW_821t2",
+      "dbf_id": 102004,
+      "name": "惊天巨著",
+      "name_en": "Tall Tales",
+      "text": "获取两张法力值消耗大于（5）点的随机龙牌。",
+      "text_en": "Get two random Dragons that cost more than (5).",
+      "cost": 2,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 2,
+        "CARD_SET": 1892,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 1892,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Matt Dixon"
+        }
+      ]
+    },
+    {
+      "id": "YOD_001b",
+      "dbf_id": 56060,
+      "name": "雏鹰起飞",
+      "name_en": "Take Flight",
+      "text": "抽一张牌。",
+      "text_en": "Draw a card.",
+      "cost": 2,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 2,
+        "CARD_SET": 1403,
+        "CLASS": 2,
+        "FACTION": 3,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 1403,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Zoltan Boros"
+        }
+      ]
+    },
+    {
+      "id": "YOD_001c",
+      "dbf_id": 56084,
+      "name": "猛禽飞掠",
+      "name_en": "Swoop In",
+      "text": "召唤一只3/2的鹰。",
+      "text_en": "Summon a 3/2 Eagle.",
+      "cost": 2,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 2,
+        "CARD_SET": 1403,
+        "CLASS": 2,
+        "FACTION": 3,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 1403,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Zoltan Boros"
+        }
+      ]
+    },
+    {
+      "id": "YOD_001t",
+      "dbf_id": 56080,
+      "name": "鹰",
+      "name_en": "Eagle",
+      "text": "",
+      "text_en": "",
+      "cost": 2,
+      "attack": 3,
+      "health": 2,
+      "type": "MINION",
+      "collectible": false,
+      "tags": {
+        "HEALTH": 2,
+        "ATK": 3,
+        "COST": 2,
+        "CARD_SET": 1403,
+        "CLASS": 2,
+        "CARDRACE": 20,
+        "CARDTYPE": 4
+      },
+      "card_set_id": 1403,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "Zoltan Boros"
+        }
+      ]
+    },
+    {
+      "id": "YOD_001ts",
+      "dbf_id": 56141,
+      "name": "乘风而起",
+      "name_en": "Rising Winds",
+      "text": "<b>抉择：</b>抽一张牌；或者召唤一只3/2的鹰。",
+      "text_en": "<b>Choose One -</b> Draw a card; or Summon a 3/2_Eagle.",
+      "cost": 2,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "COST": 2,
+        "CARD_SET": 1403,
+        "CLASS": 2,
+        "CARDTYPE": 5,
+        "RARITY": 1,
+        "CHOOSE_ONE": 1
+      },
+      "card_set_id": 1403,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": []
+    },
+    {
+      "id": "YOG_529a",
+      "dbf_id": 101569,
+      "name": "品尝罪孽",
+      "name_en": "Sinful Sampling",
+      "text": "消耗你所有的法力值，在本回合中获得等量的攻击力。",
+      "text_en": "[x]Spend all your Mana.\nGain that much\nAttack this turn.",
+      "cost": null,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "CARD_SET": 1858,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 1858,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "BOSi Studio"
+        }
+      ]
+    },
+    {
+      "id": "YOG_529b",
+      "dbf_id": 101578,
+      "name": "拒绝诱惑",
+      "name_en": "Reject Temptation",
+      "text": "消耗你所有的法力值，获得双倍的护甲值。",
+      "text_en": "[x]Spend all your Mana.\nGain twice as\nmuch Armor.",
+      "cost": null,
+      "attack": null,
+      "health": null,
+      "type": "SPELL",
+      "collectible": false,
+      "tags": {
+        "CARD_SET": 1858,
+        "CLASS": 2,
+        "CARDTYPE": 5
+      },
+      "card_set_id": 1858,
+      "source_entity_version": "2",
+      "reference_tags": [],
+      "power_keyword_tags": [],
+      "related_dbf_ids": [],
+      "xml_card_references": [],
+      "unmapped_xml_nodes": [
+        {
+          "tag": "Tag",
+          "attributes": {
+            "enumID": "342",
+            "name": "ARTISTNAME",
+            "type": "String"
+          },
+          "text": "BOSi Studio"
+        }
+      ]
+    }
+  ]
+}
